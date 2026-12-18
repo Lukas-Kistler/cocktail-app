@@ -1,0 +1,9169 @@
+{
+ "version": "0.3",
+ "stand": "2026-12-17",
+ "legende": {
+  "schwierigkeit": {
+   "1": "Einfach: direkt im Glas, kein Werkzeug nötig",
+   "2": "Standard: Shaker-Set (Shaker, Messbecher, Barlöffel, Sieb, Stößel)",
+   "3": "Extra: Standmixer oder Schichttechnik / Dry Shake"
+  },
+  "technik": {
+   "bauen": "direkt im Glas",
+   "schuetteln": "im Shaker mit Eis",
+   "ruehren": "mit Eis kalt rühren",
+   "muddeln": "Zutaten im Glas/Shaker zerdrücken",
+   "mixer": "im Standmixer",
+   "schichten": "Zutaten übereinander schichten"
+  },
+  "wesentlich": "false = kann weggelassen werden (Deko, Glasrand, optionale Zutat); zählt im Bestand-Modus nicht",
+  "eis": "Würfel / Crushed / ohne (= nur zum Shaken/Rühren)",
+  "auffuellen": "Menge ist ein Richtwert, je nach Glas",
+  "rolle": "zutat = echte Zutat, deko = Garnitur, rand = Glasrand (deko/rand immer wesentlich=false, außer Salty Dog)",
+  "geschmack": "2-3 kurze Schlagworte als Beschreibung",
+  "varianten": "Liste der IDs, die auf diesen Basiscocktail verweisen (Gegenstück zu variante_von)",
+  "status": {
+   "geprüft": "aus alter Liste, stimmt",
+   "korrigiert": "aus alter Liste, angepasst (siehe hinweis)",
+   "unsicher": "kein Standardrezept / Mengen geschätzt",
+   "neu": "neu ergänzt"
+  }
+ },
+ "zutaten": [
+  {
+   "id": "wodka",
+   "name": "Wodka",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "wodka_citron",
+   "name": "Wodka Citron (Zitrone)",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "wodka"
+   ]
+  },
+  {
+   "id": "gin",
+   "name": "Gin",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "rum_weiss",
+   "name": "Weißer Rum",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "rum_braun"
+   ]
+  },
+  {
+   "id": "rum_braun",
+   "name": "Brauner Rum",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "rum_weiss"
+   ]
+  },
+  {
+   "id": "cachaca",
+   "name": "Cachaça (z.B. Pitú)",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "rum_weiss"
+   ]
+  },
+  {
+   "id": "tequila",
+   "name": "Tequila (Silver/Blanco)",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "bourbon",
+   "name": "Bourbon / Rye Whiskey",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "whisky"
+   ]
+  },
+  {
+   "id": "whisky",
+   "name": "Whisky (Scotch/Blended)",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "bourbon",
+    "irish_whiskey"
+   ]
+  },
+  {
+   "id": "irish_whiskey",
+   "name": "Irish Whiskey",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "whisky"
+   ]
+  },
+  {
+   "id": "cognac",
+   "name": "Cognac / Weinbrand",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "galliano",
+   "name": "Galliano (L'Autentico/Vanilla)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": [
+    "vanillesirup"
+   ]
+  },
+  {
+   "id": "triple_sec",
+   "name": "Orangenlikör (Cointreau/Triple Sec)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": [
+    "blue_curacao"
+   ]
+  },
+  {
+   "id": "blue_curacao",
+   "name": "Blue Curaçao",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": [
+    "triple_sec"
+   ]
+  },
+  {
+   "id": "pfirsichlikoer",
+   "name": "Pfirsichlikör (Peach Schnapps)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "kirschlikoer",
+   "name": "Kirschlikör (Cherry Brandy)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "kaffeelikoer",
+   "name": "Kaffeelikör (z.B. Kahlúa)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "amaretto",
+   "name": "Amaretto",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "irish_cream",
+   "name": "Irish Cream (z.B. Baileys)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "creme_de_cassis",
+   "name": "Crème de Cassis",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": [
+    "brombeerlikoer"
+   ]
+  },
+  {
+   "id": "brombeerlikoer",
+   "name": "Brombeerlikör (Crème de Mûre)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": [
+    "creme_de_cassis"
+   ]
+  },
+  {
+   "id": "kokoslikoer",
+   "name": "Kokoslikör (z.B. Malibu)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "limoncello",
+   "name": "Limoncello",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "creme_de_menthe",
+   "name": "Crème de Menthe (grün)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "creme_de_cacao",
+   "name": "Crème de Cacao (weiß)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "aperol",
+   "name": "Aperol",
+   "kategorie": "Aperitif",
+   "alkoholisch": true,
+   "ersatz": [
+    "campari"
+   ]
+  },
+  {
+   "id": "campari",
+   "name": "Campari",
+   "kategorie": "Aperitif",
+   "alkoholisch": true,
+   "ersatz": [
+    "aperol"
+   ]
+  },
+  {
+   "id": "wermut_rot",
+   "name": "Roter Wermut (z.B. Martini Rosso)",
+   "kategorie": "Aperitif",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "wermut_trocken",
+   "name": "Trockener Wermut (z.B. Noilly Prat)",
+   "kategorie": "Aperitif",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "lillet",
+   "name": "Lillet Blanc",
+   "kategorie": "Aperitif",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "angostura",
+   "name": "Angostura Bitters",
+   "kategorie": "Bitter",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "prosecco",
+   "name": "Prosecco / Sekt",
+   "kategorie": "Wein & Sekt",
+   "alkoholisch": true,
+   "ersatz": [
+    "Champagner",
+    "Crémant"
+   ]
+  },
+  {
+   "id": "rotwein",
+   "name": "Rotwein",
+   "kategorie": "Wein & Sekt",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "weisswein",
+   "name": "Weißwein (trocken)",
+   "kategorie": "Wein & Sekt",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "orangensaft",
+   "name": "Orangensaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "ananassaft",
+   "name": "Ananassaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "cranberrysaft",
+   "name": "Cranberrysaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "grapefruitsaft",
+   "name": "Grapefruitsaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "apfelsaft",
+   "name": "Apfelsaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "maracujasaft",
+   "name": "Maracujasaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "mangosaft",
+   "name": "Mangosaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": [
+    "maracujasaft"
+   ]
+  },
+  {
+   "id": "kirschsaft",
+   "name": "Kirschsaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "tomatensaft",
+   "name": "Tomatensaft",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "pfirsichnektar",
+   "name": "Pfirsichnektar / -püree",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "limettensaft",
+   "name": "Limettensaft (frisch)",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": [
+    "zitronensaft"
+   ]
+  },
+  {
+   "id": "zitronensaft",
+   "name": "Zitronensaft (frisch)",
+   "kategorie": "Saft",
+   "alkoholisch": false,
+   "ersatz": [
+    "limettensaft"
+   ]
+  },
+  {
+   "id": "zuckersirup",
+   "name": "Zuckersirup",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "Agavendicksaft",
+    "Rohrzuckersirup",
+    "2 TL Zucker"
+   ]
+  },
+  {
+   "id": "grenadine",
+   "name": "Grenadine",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "himbeersirup"
+   ]
+  },
+  {
+   "id": "himbeersirup",
+   "name": "Himbeersirup",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "grenadine"
+   ]
+  },
+  {
+   "id": "vanillesirup",
+   "name": "Vanillesirup",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "zuckersirup"
+   ]
+  },
+  {
+   "id": "holundersirup",
+   "name": "Holunderblütensirup",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "limettensirup",
+   "name": "Limettensirup (z.B. Rose's)",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "limettensaft + zuckersirup"
+   ]
+  },
+  {
+   "id": "mandelsirup",
+   "name": "Mandelsirup (Orgeat)",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "amaretto"
+   ]
+  },
+  {
+   "id": "honigsirup",
+   "name": "Honigsirup (Honig 1:1 mit warmem Wasser)",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "zuckersirup"
+   ]
+  },
+  {
+   "id": "agavendicksaft",
+   "name": "Agavendicksaft",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "zuckersirup"
+   ]
+  },
+  {
+   "id": "kokoscreme",
+   "name": "Kokoscreme, gesüßt (Cream of Coconut, z.B. Coco López)",
+   "kategorie": "Sirup",
+   "alkoholisch": false,
+   "ersatz": [
+    "Kokosmilch + Zuckersirup"
+   ]
+  },
+  {
+   "id": "tonic",
+   "name": "Tonic Water",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "soda",
+   "name": "Sodawasser / Mineralwasser",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "stilles_wasser",
+   "name": "Stilles Wasser",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "ginger_beer",
+   "name": "Ginger Beer",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": [
+    "ginger_ale"
+   ]
+  },
+  {
+   "id": "ginger_ale",
+   "name": "Ginger Ale",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": [
+    "ginger_beer"
+   ]
+  },
+  {
+   "id": "cola",
+   "name": "Cola",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "zitronenlimo",
+   "name": "Zitronenlimonade (z.B. Sprite)",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "grapefruitlimo",
+   "name": "Grapefruitlimonade (z.B. Schweppes Pink Grapefruit)",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": [
+    "grapefruitsaft + soda"
+   ]
+  },
+  {
+   "id": "wild_berry",
+   "name": "Wild Berry Limonade (z.B. Schweppes)",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": [
+    "tonic"
+   ]
+  },
+  {
+   "id": "limette",
+   "name": "Limette (frisch)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "zitrone",
+   "name": "Zitrone (frisch)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "orange",
+   "name": "Orange (frisch)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "grapefruit",
+   "name": "Grapefruit (frisch)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "minze",
+   "name": "Minze (frisch)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "basilikum",
+   "name": "Basilikum (frisch)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "thymian",
+   "name": "Thymian (frisch)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "gurke",
+   "name": "Salatgurke",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "erdbeeren",
+   "name": "Erdbeeren (frisch oder TK)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": [
+    "erdbeersirup"
+   ]
+  },
+  {
+   "id": "ananas",
+   "name": "Ananas (Stück)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "brombeeren",
+   "name": "Brombeeren",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "sellerie",
+   "name": "Staudensellerie",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "cocktailkirsche",
+   "name": "Cocktailkirsche",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "olive",
+   "name": "Olive",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": [
+    "Zitronenzeste"
+   ]
+  },
+  {
+   "id": "sahne",
+   "name": "Sahne",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": [
+    "Milch (dünner)"
+   ]
+  },
+  {
+   "id": "eiweiss",
+   "name": "Eiweiß",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": [
+    "Aquafaba (Kichererbsenwasser)"
+   ]
+  },
+  {
+   "id": "espresso",
+   "name": "Espresso (frisch, abgekühlt)",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": [
+    "starker Kaffee"
+   ]
+  },
+  {
+   "id": "kaffee",
+   "name": "Heißer Kaffee",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "brauner_zucker",
+   "name": "Brauner Zucker / Rohrzucker",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": [
+    "weißer Zucker",
+    "zuckersirup"
+   ]
+  },
+  {
+   "id": "zucker",
+   "name": "Zucker",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": [
+    "zuckersirup"
+   ]
+  },
+  {
+   "id": "salz",
+   "name": "Salz",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "pfeffer",
+   "name": "Pfeffer",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "worcester",
+   "name": "Worcestershiresauce",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "tabasco",
+   "name": "Tabasco",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "muskat",
+   "name": "Muskatnuss (gerieben)",
+   "kategorie": "Sonstiges",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "pisco",
+   "name": "Pisco",
+   "kategorie": "Spirituose",
+   "alkoholisch": true,
+   "ersatz": [
+    "cachaca"
+   ]
+  },
+  {
+   "id": "melonenlikoer",
+   "name": "Melonenlikör (z.B. Midori)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "jalapeno",
+   "name": "Jalapeño / Chili (Scheiben)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": [
+    "tabasco"
+   ]
+  },
+  {
+   "id": "banane",
+   "name": "Banane (reif)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "mango",
+   "name": "Mango (frisch oder TK)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": [
+    "mangosaft"
+   ]
+  },
+  {
+   "id": "himbeeren",
+   "name": "Himbeeren (frisch oder TK)",
+   "kategorie": "Frisch",
+   "alkoholisch": false,
+   "ersatz": [
+    "himbeersirup"
+   ]
+  }
+ ],
+ "rezepte": [
+  {
+   "id": "harvey_wallbanger",
+   "name": "Harvey Wallbanger",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "galliano",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "zum Schluss obenauf geben"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka und Orangensaft auf Eis ins Glas, kurz umrühren, Galliano vorsichtig obenauf gießen.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "Passt zum IBA-Rezept (4,5 / 9 / 1,5 cl). 'Galliano Vanilla' und 'L'Autentico' gehen beide.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "Vanille"
+   ]
+  },
+  {
+   "id": "galliano_breeze",
+   "name": "Galliano Breeze",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "galliano",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wodka",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "apfelsaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas geben und umrühren.",
+   "quelle": "alte Liste",
+   "status": "unsicher",
+   "hinweis": "Kein bekanntes Standardrezept (vermutlich Markenrezept von Galliano). Mengen plausibel, unverändert übernommen.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß",
+    "Vanille"
+   ]
+  },
+  {
+   "id": "moscow_mule",
+   "name": "Moscow Mule",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Kupferbecher oder Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 16,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "gurke",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka und Limettensaft auf Eis geben, mit Ginger Beer auffüllen, kurz umrühren.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "IBA: 4,5 cl Wodka / 1,5 cl Limette / 12 cl Ginger Beer. Kupferbecher ist optional.",
+   "varianten": [
+    "gin_gin_mule",
+    "mexican_mule",
+    "kentucky_mule",
+    "virgin_mule",
+    "london_mule",
+    "rum_mule"
+   ],
+   "geschmack": [
+    "würzig",
+    "sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "red_russian_ananas",
+   "name": "Red Russian mit Ananassaft",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kirschlikoer",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka und Kirschlikör auf Eis geben, mit Ananassaft auffüllen, umrühren.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "'Rest Ananassaft' als ca. 10 cl angenommen, '1 Minze' als Minzzweig zur Deko gedeutet.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "wodka_limette",
+   "name": "Wodka-Limetten-Cocktail",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "entspricht 2 TL"
+    },
+    {
+     "zutat": "zitronenlimo",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka und Limettensirup auf Eis, mit Zitronenlimonade und Mineralwasser auffüllen.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "Mengen für Limo und Wasser fehlten, je 6 cl geschätzt. 6 cl Wodka ist kräftig, 4 cl reichen auch.",
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "sex_on_the_beach",
+   "name": "Sex on the Beach",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "pfirsichlikoer",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas und umrühren (oder kurz shaken).",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": "Offizielles Rezept. Deine Version mit Ananas steht als eigene Variante drin.",
+   "varianten": [
+    "sex_on_the_beach_ananas",
+    "woo_woo",
+    "safe_sex_on_the_beach"
+   ],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "sex_on_the_beach_ananas",
+   "name": "Sex on the Beach (mit Ananas)",
+   "alias": [],
+   "variante_von": "sex_on_the_beach",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "pfirsichlikoer",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf frisches Eis abseihen.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "Verbreitete Version mit Ananas. Recht süß; mit 2 cl Pfirsichlikör ausgewogener.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "pina_colada",
+   "name": "Piña Colada",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananas",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "cocktailkirsche",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles kräftig mit Eis shaken und auf Crushed Ice abseihen. Alternativ mit Eis im Mixer.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "'Dickflüssige Kokosnusscreme' = gesüßte Cream of Coconut. Sahne ist optional.",
+   "varianten": [
+    "virgin_colada",
+    "chi_chi",
+    "strawberry_colada",
+    "virgin_colada_erdbeer"
+   ],
+   "geschmack": [
+    "cremig",
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "gin_orange",
+   "name": "Gin Orange",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Gin auf Eis, mit Orangensaft auffüllen, umrühren.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "lillet_tonic",
+   "name": "Lillet Tonic (Lillet Vive)",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Aperitif",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "lillet",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tonic",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "gurke",
+     "menge": 2,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Lillet und Tonic auf viel Eis ins Weinglas, Deko dazu.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "lillet_gin_tonic",
+    "lillet_wild_berry"
+   ],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "lillet_gin_tonic",
+   "name": "Lillet Cocktail mit Gin",
+   "alias": [],
+   "variante_von": "lillet_tonic",
+   "alkoholisch": true,
+   "basis": "Aperitif",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "lillet",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "gin",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tonic",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruit",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "gurke",
+     "menge": 3,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Lillet und Gin auf viel Eis, mit Tonic auffüllen, Grapefruit und Gurke dazu.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "'1 Grapefruit / 1 Salatgurke' waren wohl für mehrere Gläser gedacht; hier je 1 Glas: 1 Grapefruitscheibe, 3 Gurkenscheiben.",
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "soho_sling",
+   "name": "Soho Sling",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "apfelsaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "½ Limette"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "thymian",
+     "menge": 2,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Gin, Apfelsaft und Limettensaft auf Eis, mit Ginger Beer auffüllen, Thymian dazu.",
+   "quelle": "alte Liste",
+   "status": "unsicher",
+   "hinweis": "Kein bekanntes Standardrezept gefunden; unverändert übernommen. ½ Limette ≈ 1,5 cl.",
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "fruchtig",
+    "sauer"
+   ]
+  },
+  {
+   "id": "mojito",
+   "name": "Mojito",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "geachtelt"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Limette und Zucker im Glas zerdrücken, Minze dazu und leicht andrücken. Crushed Ice und Rum dazu, mit Soda auffüllen, umrühren.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "Die Version mit Ginger Beer steht jetzt als eigene Variante (Ginger Mojito). IBA nutzt weißen Zucker; brauner geht genauso.",
+   "varianten": [
+    "ginger_mojito",
+    "strawberry_mojito",
+    "virgin_mojito",
+    "mojito_royal",
+    "berry_mojito",
+    "maracuja_mojito"
+   ],
+   "geschmack": [
+    "süß-sauer",
+    "frisch",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "ginger_mojito",
+   "name": "Ginger Mojito",
+   "alias": [],
+   "variante_von": "mojito",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 1,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Mojito, aber mit Ginger Beer statt Soda auffüllen; etwas weniger Zucker, da Ginger Beer süß ist.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "Aus 'Sodawasser / Ginger Beer' im Mojito abgeleitet.",
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "süß-sauer",
+    "frisch"
+   ]
+  },
+  {
+   "id": "planters_punch",
+   "name": "Planter's Punch",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "rum_braun",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "angostura",
+     "menge": 2,
+     "einheit": "Spritzer",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf frisches Eis abseihen.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "Wer es weniger süß mag: Zitronensaft auf 2 cl erhöhen (wie im IBA-Rezept).",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "red_lady",
+   "name": "Red Lady",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "himbeersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "stilles_wasser",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat",
+     "notiz": "nur zum Verdünnen"
+    }
+   ],
+   "zubereitung": "Alles mit Eis kräftig shaken und abseihen (oder auf Crushed Ice servieren).",
+   "quelle": "alte Liste",
+   "status": "unsicher",
+   "hinweis": "Kein Standardrezept, ähnlich dem Clover Club. Das Wasser ist verzichtbar, Shaken verdünnt schon.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "daiquiri",
+   "name": "Daiquiri",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis kräftig shaken und in eine vorgekühlte Schale abseihen.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "IBA: 6 / 2 / 1,5 cl. Klassisch mit Limette, Zitrone geht.",
+   "varianten": [
+    "frucht_daiquiri",
+    "frozen_daiquiri",
+    "strawberry_daiquiri",
+    "banana_daiquiri",
+    "mango_daiquiri",
+    "virgin_strawberry_daiquiri"
+   ],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "cosmopolitan",
+   "name": "Cosmopolitan",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Martiniglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wodka_citron",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Zeste",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und in ein vorgekühltes Glas abseihen.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "Wodka von 2 auf 4 cl erhöht, Cointreau/Limette an IBA angepasst (alt: 2 / 3 / 2 / 1 cl).",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "caipirinha",
+   "name": "Caipirinha",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Cachaça",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "cachaca",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "geachtelt"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "EL",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "nach Geschmack, 1 EL reicht oft"
+    }
+   ],
+   "zubereitung": "Limette und Zucker im Glas zerdrücken, mit Crushed Ice füllen, Cachaça dazu, umrühren.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "IBA: 5 cl Cachaça, 4 TL Zucker.",
+   "varianten": [
+    "caipiroska",
+    "caipirissima",
+    "ipanema",
+    "erdbeer_caipirinha",
+    "maracuja_caipirinha"
+   ],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "mango_rum",
+   "name": "Mango-Cocktail",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "mangosaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Rum und Mangosaft auf Crushed Ice, umrühren.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "solero",
+   "name": "Solero Cocktail",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "vanillesirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "maracujasaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf Crushed Ice abseihen.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "Tippfehler 'Orangensaft1' korrigiert.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "Vanille",
+    "süß"
+   ]
+  },
+  {
+   "id": "blue_hawaii",
+   "name": "Blue Hawaii",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "blue_curacao",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "ca. ½–1 Limette"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananas",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf Crushed Ice abseihen.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "'1 Limette / 1 Zucker' in cl umgerechnet. Original enthält zusätzlich 3 cl weißen Rum.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "margarita",
+   "name": "Margarita",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Salzrand"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Glasrand optional mit Limette befeuchten und in Salz tauchen. Alles mit Eis shaken und abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "frucht_margarita",
+    "blue_margarita",
+    "tommys_margarita",
+    "frozen_margarita",
+    "strawberry_margarita",
+    "spicy_margarita",
+    "pineapple_margarita",
+    "virgin_margarita"
+   ],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "frucht_margarita",
+   "name": "Frucht-Margarita (z.B. Mango)",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "mangosaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "maracujasaft",
+      "ananassaft",
+      "erdbeersirup"
+     ]
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Salz- oder Zuckerrand"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": "Aus 'Margaritas' mit Saft nach Belieben. Blue-Curaçao-Version als eigene Variante.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "blue_margarita",
+   "name": "Blue Margarita",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "blue_curacao",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Salzrand"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "alte Liste",
+   "status": "korrigiert",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "frucht_daiquiri",
+   "name": "Frucht-Daiquiri (Mango oder Kirsch)",
+   "alias": [],
+   "variante_von": "daiquiri",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "mangosaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "kirschsaft"
+     ]
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 0.5,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat",
+     "notiz": "statt 1 Prise Zucker"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "Prise Zucker in Sirup umgerechnet (löst sich besser).",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "sauer"
+   ]
+  },
+  {
+   "id": "tinto_de_verano",
+   "name": "Tinto de Verano",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rotwein",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronenlimo",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Rotwein und Zitronenlimonade auf Eis, umrühren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "rotwein_cocktail",
+    "kalimotxo"
+   ],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "rotwein_cocktail",
+   "name": "Rotwein-Cocktail",
+   "alias": [],
+   "variante_von": "tinto_de_verano",
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rotwein",
+     "menge": 25,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "halbtrocken"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas, umrühren.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "Von Lukas bestätigt: Zitronensaft. Recht sauer; 250 ml Wein ergibt ein großes Glas.",
+   "varianten": [],
+   "geschmack": [
+    "sauer",
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "tequila_sunrise",
+   "name": "Tequila Sunrise",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 11,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "zum Schluss, sinkt nach unten"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Tequila, Orangen- und Zitronensaft auf Eis, umrühren. Grenadine langsam hineingießen, nicht mehr rühren.",
+   "quelle": "alte Liste",
+   "status": "geprüft",
+   "hinweis": "IBA: 4,5 / 9 / 1,5 cl, ohne Zitrone.",
+   "varianten": [
+    "virgin_sunrise"
+   ],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "screwdriver",
+   "name": "Screwdriver",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka auf Eis, mit Orangensaft auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "vodka_tonic",
+   "name": "Wodka Tonic",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tonic",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka auf Eis, mit Tonic auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "cape_codder",
+   "name": "Cape Codder (Wodka Cranberry)",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka auf Eis, mit Cranberrysaft auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "sea_breeze",
+    "bay_breeze"
+   ],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "sea_breeze",
+   "name": "Sea Breeze",
+   "alias": [],
+   "variante_von": "cape_codder",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruitsaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas, umrühren.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "herb"
+   ]
+  },
+  {
+   "id": "bay_breeze",
+   "name": "Bay Breeze",
+   "alias": [],
+   "variante_von": "cape_codder",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas, umrühren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "woo_woo",
+   "name": "Woo Woo",
+   "alias": [],
+   "variante_von": "sex_on_the_beach",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "pfirsichlikoer",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas, umrühren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "greyhound",
+   "name": "Greyhound",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruitsaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Wodka auf Eis, mit Grapefruitsaft auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "salty_dog"
+   ],
+   "geschmack": [
+    "fruchtig",
+    "herb"
+   ]
+  },
+  {
+   "id": "salty_dog",
+   "name": "Salty Dog",
+   "alias": [],
+   "variante_von": "greyhound",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruitsaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": true,
+     "rolle": "rand",
+     "notiz": "Salzrand – macht den Drink aus"
+    }
+   ],
+   "zubereitung": "Glasrand salzen, Wodka und Grapefruitsaft auf Eis.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "salzig"
+   ]
+  },
+  {
+   "id": "black_russian",
+   "name": "Black Russian",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kaffeelikoer",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Beides auf Eis ins Glas, umrühren.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "white_russian",
+    "colorado_bulldog",
+    "mudslide"
+   ],
+   "geschmack": [
+    "Kaffee",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "white_russian",
+   "name": "White Russian",
+   "alias": [],
+   "variante_von": "black_russian",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kaffeelikoer",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "leicht angeschlagen oder flüssig"
+    }
+   ],
+   "zubereitung": "Wodka und Kaffeelikör auf Eis, Sahne obenauf geben.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "Kaffee",
+    "cremig"
+   ]
+  },
+  {
+   "id": "espresso_martini",
+   "name": "Espresso Martini",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [
+    "Espressomaschine oder starker Kaffee"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kaffeelikoer",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "espresso",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "espresso",
+     "menge": 3,
+     "einheit": "Kaffeebohnen",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis sehr kräftig shaken (für den Schaum) und abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "Kaffee",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "bloody_mary",
+   "name": "Bloody Mary",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tomatensaft",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "worcester",
+     "menge": 2,
+     "einheit": "Spritzer",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tabasco",
+     "menge": 1,
+     "einheit": "Spritzer",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": 1,
+     "einheit": "Prise",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "pfeffer",
+     "menge": 1,
+     "einheit": "Prise",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sellerie",
+     "menge": 1,
+     "einheit": "Stange",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas und gut umrühren; nach Geschmack würzen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "virgin_mary",
+    "bloody_maria"
+   ],
+   "geschmack": [
+    "würzig",
+    "salzig"
+   ]
+  },
+  {
+   "id": "lemon_drop",
+   "name": "Lemon Drop",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Martiniglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "wodka_citron"
+     ]
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zucker",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Zuckerrand"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, in ein Glas mit Zuckerrand abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "kamikaze",
+   "name": "Kamikaze",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Shotglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, abseihen. Als Shot oder kleiner Drink.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "pornstar_martini",
+   "name": "Pornstar Martini (vereinfacht)",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "maracujasaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "statt Maracujapüree und -likör"
+    },
+    {
+     "zutat": "vanillesirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat",
+     "notiz": "separat im Shotglas dazu"
+    }
+   ],
+   "zubereitung": "Alles außer Prosecco mit Eis shaken und abseihen. Prosecco optional daneben servieren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Vereinfacht: Original nutzt Vanille-Wodka, Maracujalikör (Passoã) und frische Maracuja.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "Vanille",
+    "sauer"
+   ]
+  },
+  {
+   "id": "caipiroska",
+   "name": "Caipiroska",
+   "alias": [],
+   "variante_von": "caipirinha",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Wie Caipirinha, aber mit Wodka.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "long_island",
+   "name": "Long Island Iced Tea",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Mehrere",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "gin",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "rum_weiss",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tequila",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cola",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles außer Cola auf Eis, umrühren, mit einem Schuss Cola auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": "Viele Flaschen, aber einfach. Sehr stark.",
+   "varianten": [
+    "long_beach"
+   ],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "swimming_pool",
+   "name": "Swimming Pool",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "rum_weiss",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "blue_curacao",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "zum Schluss obenauf"
+    },
+    {
+     "zutat": "ananas",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles außer Blue Curaçao mit Eis shaken, auf Crushed Ice abseihen, Blue Curaçao darübergießen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Mengen nach gängigen deutschen Barbüchern, leicht unterschiedlich je Quelle.",
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig",
+    "süß"
+   ]
+  },
+  {
+   "id": "vodka_sour",
+   "name": "Wodka Sour",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf Eis abseihen. Mit Eiweiß zuerst ohne Eis shaken.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "gin_tonic",
+   "name": "Gin Tonic",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrink- oder Ballonglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tonic",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "gurke",
+     "menge": 2,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Gin auf viel Eis, mit Tonic auffüllen, kurz umrühren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "tom_collins",
+   "name": "Tom Collins",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Gin, Zitrone und Sirup auf Eis, umrühren, mit Soda auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "gin_fizz",
+    "john_collins",
+    "vodka_collins",
+    "lynchburg_lemonade"
+   ],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "gin_fizz",
+   "name": "Gin Fizz",
+   "alias": [],
+   "variante_von": "tom_collins",
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Gin, Zitrone und Sirup mit Eis shaken, ins Glas abseihen, mit Soda auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "gin_sour",
+   "name": "Gin Sour",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "gimlet",
+   "name": "Gimlet",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "limettensirup"
+     ]
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Klassisch mit Rose's Lime (dann ohne Zuckersirup).",
+   "varianten": [
+    "vodka_gimlet"
+   ],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "southside",
+   "name": "Southside",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 6,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und fein abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "frisch"
+   ]
+  },
+  {
+   "id": "gin_basil_smash",
+   "name": "Gin Basil Smash",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "basilikum",
+     "menge": 10,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Basilikum im Shaker andrücken, Rest und Eis dazu, kräftig shaken, auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "frisch"
+   ]
+  },
+  {
+   "id": "bramble",
+   "name": "Bramble",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brombeerlikoer",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "zum Schluss darübergießen"
+    },
+    {
+     "zutat": "brombeeren",
+     "menge": 2,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Gin, Zitrone und Sirup mit Eis shaken, auf Crushed Ice abseihen, Likör darüberträufeln.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "french_75",
+   "name": "French 75",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Sektflöte",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Gin, Zitrone und Sirup mit Eis shaken, in die Sektflöte abseihen, mit Sekt auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "clover_club",
+   "name": "Clover Club",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "himbeersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Erst ohne Eis shaken (Dry Shake), dann mit Eis noch mal shaken und abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": "Dry Shake mit Eiweiß. Ähnelt der Red Lady.",
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "negroni",
+   "name": "Negroni",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "campari",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wermut_rot",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Zeste",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas und gut umrühren.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "americano",
+    "negroni_sbagliato",
+    "boulevardier"
+   ],
+   "geschmack": [
+    "herb",
+    "bitter",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "americano",
+   "name": "Americano",
+   "alias": [],
+   "variante_von": "negroni",
+   "alkoholisch": true,
+   "basis": "Aperitif",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "campari",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wermut_rot",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Campari und Wermut auf Eis, mit Soda auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "negroni_sbagliato",
+   "name": "Negroni Sbagliato",
+   "alias": [],
+   "variante_von": "negroni",
+   "alkoholisch": true,
+   "basis": "Aperitif",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "campari",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wermut_rot",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Campari und Wermut auf Eis, mit Prosecco auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "dry_martini",
+   "name": "Dry Martini",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "ruehren",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Martiniglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wermut_trocken",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "olive",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Mit Eis kalt rühren, in ein vorgekühltes Glas abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "vodka_martini",
+    "dirty_martini"
+   ],
+   "geschmack": [
+    "kräftig",
+    "trocken"
+   ]
+  },
+  {
+   "id": "gin_gin_mule",
+   "name": "Gin Gin Mule",
+   "alias": [],
+   "variante_von": "moscow_mule",
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 6,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Gin, Limette, Sirup und Minze mit Eis shaken, auf Eis abseihen, mit Ginger Beer auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "süß-sauer",
+    "frisch"
+   ]
+  },
+  {
+   "id": "aperol_spritz",
+   "name": "Aperol Spritz",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Aperitif",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "prosecco",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "aperol",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Eis ins Glas, Prosecco, dann Aperol, dann Soda. Kurz umrühren.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "campari_spritz",
+    "limoncello_spritz"
+   ],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "campari_spritz",
+   "name": "Campari Spritz",
+   "alias": [],
+   "variante_von": "aperol_spritz",
+   "alkoholisch": true,
+   "basis": "Aperitif",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "prosecco",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "campari",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Aperol Spritz, mit Campari (herber).",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "limoncello_spritz",
+   "name": "Limoncello Spritz",
+   "alias": [],
+   "variante_von": "aperol_spritz",
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "prosecco",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limoncello",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Aperol Spritz, mit Limoncello.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "prosecco",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "holundersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Sirup und Minze ins Glas, Eis, Prosecco und Soda dazu, umrühren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "virgin_hugo"
+   ],
+   "geschmack": [
+    "frisch",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "lillet_wild_berry",
+   "name": "Lillet Wild Berry",
+   "alias": [],
+   "variante_von": "lillet_tonic",
+   "alkoholisch": true,
+   "basis": "Aperitif",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "lillet",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wild_berry",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Lillet und Wild Berry auf viel Eis.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "kir",
+   "name": "Kir",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "weisswein",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "creme_de_cassis",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Cassis ins Glas, mit kaltem Weißwein auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "kir_royal"
+   ],
+   "geschmack": [
+    "fruchtig",
+    "trocken"
+   ]
+  },
+  {
+   "id": "kir_royal",
+   "name": "Kir Royal",
+   "alias": [],
+   "variante_von": "kir",
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Sektflöte",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "prosecco",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "creme_de_cassis",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Cassis in die Sektflöte, mit kaltem Sekt auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "mimosa",
+   "name": "Mimosa",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Sektflöte",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "orangensaft",
+     "menge": 7.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 7.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Orangensaft in die Flöte, mit Sekt auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "poinsettia"
+   ],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "bellini",
+   "name": "Bellini",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Sektflöte",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "pfirsichnektar",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Pfirsichpüree in die Flöte, langsam mit Prosecco auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "rossini"
+   ],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "kalimotxo",
+   "name": "Kalimotxo",
+   "alias": [],
+   "variante_von": "tinto_de_verano",
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rotwein",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cola",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Rotwein und Cola zu gleichen Teilen auf Eis.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "cuba_libre",
+   "name": "Cuba Libre",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cola",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Spalte",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Rum und Limette auf Eis, mit Cola auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "prickelnd",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "dark_n_stormy",
+   "name": "Dark 'n' Stormy",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_braun",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Spalte",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Ginger Beer auf Eis, braunen Rum obenauf gießen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "frozen_daiquiri",
+   "name": "Frozen Daiquiri",
+   "alias": [],
+   "variante_von": "daiquiri",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Mit einer Tasse Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "strawberry_daiquiri",
+   "name": "Strawberry Daiquiri",
+   "alias": [],
+   "variante_von": "daiquiri",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 5,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit einer Tasse Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Ohne Mixer: 2 cl Erdbeersirup statt Erdbeeren und Zuckersirup, dann normal shaken.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "strawberry_mojito",
+   "name": "Strawberry Mojito",
+   "alias": [],
+   "variante_von": "mojito",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 3,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Mojito, Erdbeeren mit der Limette zerdrücken.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer",
+    "frisch"
+   ]
+  },
+  {
+   "id": "caipirissima",
+   "name": "Caipirissima",
+   "alias": [],
+   "variante_von": "caipirinha",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Wie Caipirinha, aber mit weißem Rum.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "mai_tai",
+   "name": "Mai Tai (vereinfacht)",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "rum_braun",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "mandelsirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Spalte",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf Crushed Ice abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": "Vereinfacht: Original nutzt Jamaika- und Martinique-Rum und Orange Curaçao.",
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "painkiller",
+   "name": "Painkiller",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_braun",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "muskat",
+     "menge": 1,
+     "einheit": "Prise",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Crushed Ice abseihen, Muskat darüber.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "hurricane",
+   "name": "Hurricane",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "rum_braun",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "maracujasaft",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf Eis abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": "Leicht vereinfacht (ohne extra Zuckersirup).",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "malibu_ananas",
+   "name": "Kokos-Ananas (Malibu Pineapple)",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "kokoslikoer",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Likör auf Eis, mit Ananassaft auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "tommys_margarita",
+   "name": "Tommy's Margarita",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "agavendicksaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "frozen_margarita",
+   "name": "Frozen Margarita",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Glasrand"
+    }
+   ],
+   "zubereitung": "Mit einer Tasse Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "strawberry_margarita",
+   "name": "Strawberry Margarita",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 4,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zucker",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Zuckerrand"
+    }
+   ],
+   "zubereitung": "Mit einer Tasse Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Ohne Mixer: 2 cl Erdbeersirup statt Erdbeeren und Zuckersirup, dann shaken.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "paloma",
+   "name": "Paloma",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruitlimo",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": 1,
+     "einheit": "Prise",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Salzrand"
+    }
+   ],
+   "zubereitung": "Tequila und Limette auf Eis, mit Grapefruitlimonade auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "virgin_paloma"
+   ],
+   "geschmack": [
+    "fruchtig",
+    "sauer",
+    "herb"
+   ]
+  },
+  {
+   "id": "mexican_mule",
+   "name": "Mexican Mule",
+   "alias": [],
+   "variante_von": "moscow_mule",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Kupferbecher oder Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Wie Moscow Mule, mit Tequila.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "el_diablo",
+   "name": "El Diablo",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "creme_de_cassis",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Tequila und Limette auf Eis, mit Ginger Beer auffüllen, Cassis darübergießen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "whiskey_sour",
+   "name": "Whiskey Sour",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cocktailkirsche",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen. Mit Eiweiß: erst ohne Eis shaken.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "vodka_sour",
+    "gin_sour",
+    "amaretto_sour",
+    "gold_rush",
+    "new_york_sour",
+    "pisco_sour",
+    "midori_sour"
+   ],
+   "geschmack": [
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "amaretto_sour",
+   "name": "Amaretto Sour",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "amaretto",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cocktailkirsche",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "nussig"
+   ]
+  },
+  {
+   "id": "gold_rush",
+   "name": "Gold Rush",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "honigsirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "old_fashioned",
+   "name": "Old Fashioned",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "ruehren",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 0.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "oder 1 Zuckerwürfel"
+    },
+    {
+     "zutat": "angostura",
+     "menge": 2,
+     "einheit": "Spritzer",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Zeste",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis im Glas kalt rühren, Orangenzeste darüber ausdrücken.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "kräftig",
+    "würzig"
+   ]
+  },
+  {
+   "id": "manhattan",
+   "name": "Manhattan",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "ruehren",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wermut_rot",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "angostura",
+     "menge": 1,
+     "einheit": "Spritzer",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cocktailkirsche",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Mit Eis kalt rühren, in ein vorgekühltes Glas abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "kräftig",
+    "würzig"
+   ]
+  },
+  {
+   "id": "boulevardier",
+   "name": "Boulevardier",
+   "alias": [],
+   "variante_von": "negroni",
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "campari",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wermut_rot",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Zeste",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas und gut umrühren.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "mint_julep",
+   "name": "Mint Julep",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Minze mit Sirup leicht andrücken, Crushed Ice und Bourbon dazu, rühren bis das Glas beschlägt.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "kräftig",
+    "minzig"
+   ]
+  },
+  {
+   "id": "whisky_cola",
+   "name": "Whisky Cola",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "whisky",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "bourbon"
+     ]
+    },
+    {
+     "zutat": "cola",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Whisky auf Eis, mit Cola auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "whisky_ginger",
+   "name": "Whisky Ginger (Highball)",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "whisky",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "bourbon",
+      "irish_whiskey"
+     ]
+    },
+    {
+     "zutat": "ginger_ale",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Zeste",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Whisky auf Eis, mit Ginger Ale auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "kentucky_mule",
+   "name": "Kentucky Mule",
+   "alias": [],
+   "variante_von": "moscow_mule",
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Kupferbecher oder Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Moscow Mule, mit Bourbon.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "irish_coffee",
+   "name": "Irish Coffee",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "schichten",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Heißer Kaffee"
+   ],
+   "glas": "Irish-Coffee-Glas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "irish_whiskey",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kaffee",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 1,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "leicht angeschlagen"
+    }
+   ],
+   "zubereitung": "Zucker im heißen Kaffee lösen, Whiskey dazu, Sahne über einen Löffelrücken obenauf gleiten lassen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "Kaffee",
+    "cremig",
+    "heiß"
+   ]
+  },
+  {
+   "id": "sidecar",
+   "name": "Sidecar",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Cognac",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "cognac",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zucker",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Zuckerrand"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "brandy_alexander",
+   "name": "Brandy Alexander",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Cognac",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "cognac",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "creme_de_cacao",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "muskat",
+     "menge": 1,
+     "einheit": "Prise",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, abseihen, Muskat darüber.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "Schoko",
+    "süß"
+   ]
+  },
+  {
+   "id": "grasshopper",
+   "name": "Grasshopper",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "creme_de_menthe",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "creme_de_cacao",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "minzig",
+    "süß"
+   ]
+  },
+  {
+   "id": "b52",
+   "name": "B-52",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "schichten",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [],
+   "glas": "Shotglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "kaffeelikoer",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "irish_cream",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "klassisch Grand Marnier"
+    }
+   ],
+   "zubereitung": "In dieser Reihenfolge über einen Barlöffel vorsichtig ins Shotglas schichten.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "Kaffee",
+    "cremig"
+   ]
+  },
+  {
+   "id": "virgin_mojito",
+   "name": "Virgin Mojito",
+   "alias": [],
+   "variante_von": "mojito",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Mojito ohne Rum; mit Soda (oder Ginger Ale / Zitronenlimo) auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "frisch",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "virgin_colada",
+   "name": "Virgin Colada",
+   "alias": [],
+   "variante_von": "pina_colada",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "ananassaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananas",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis kräftig shaken, auf Crushed Ice abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "ipanema",
+   "name": "Ipanema",
+   "alias": [],
+   "variante_von": "caipirinha",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "maracujasaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_ale",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Limette und Zucker zerdrücken, Crushed Ice dazu, mit Maracujasaft und Ginger Ale auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "virgin_sunrise",
+   "name": "Virgin Sunrise",
+   "alias": [],
+   "variante_von": "tequila_sunrise",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "orangensaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Orangensaft auf Eis, Grenadine langsam hineingießen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß"
+   ]
+  },
+  {
+   "id": "safe_sex_on_the_beach",
+   "name": "Safe Sex on the Beach",
+   "alias": [],
+   "variante_von": "sex_on_the_beach",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "pfirsichnektar",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß"
+   ]
+  },
+  {
+   "id": "virgin_mule",
+   "name": "Virgin Mule",
+   "alias": [],
+   "variante_von": "moscow_mule",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Kupferbecher oder Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 15,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Limettensaft auf Eis, mit Ginger Beer auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "virgin_mary",
+   "name": "Virgin Mary",
+   "alias": [],
+   "variante_von": "bloody_mary",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tomatensaft",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "worcester",
+     "menge": 2,
+     "einheit": "Spritzer",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tabasco",
+     "menge": 1,
+     "einheit": "Spritzer",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": 1,
+     "einheit": "Prise",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "pfeffer",
+     "menge": 1,
+     "einheit": "Prise",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sellerie",
+     "menge": 1,
+     "einheit": "Stange",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles auf Eis ins Glas, umrühren, würzen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "salzig"
+   ]
+  },
+  {
+   "id": "shirley_temple",
+   "name": "Shirley Temple",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "ginger_ale",
+     "menge": 15,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cocktailkirsche",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Ginger Ale auf Eis, Grenadine dazu.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "florida",
+   "name": "Florida",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "orangensaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruitsaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Säfte und Sirup mit Eis shaken, auf Eis abseihen, optional mit Soda auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Mengen je nach Quelle leicht unterschiedlich.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer",
+    "herb"
+   ]
+  },
+  {
+   "id": "cinderella",
+   "name": "Cinderella",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "orangensaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Säfte und Grenadine mit Eis shaken, auf Eis abseihen, mit Soda auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "coconut_kiss",
+   "name": "Coconut Kiss",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "ananassaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kirschsaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Crushed Ice abseihen.",
+   "quelle": "Standardrezept",
+   "status": "unsicher",
+   "hinweis": "Mengen geschätzt, Rezepte weichen stark voneinander ab.",
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "banana_daiquiri",
+   "name": "Banana Daiquiri",
+   "alias": [],
+   "variante_von": "daiquiri",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "banane",
+     "menge": 0.5,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit einer Tasse Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "mango_daiquiri",
+   "name": "Frozen Mango Daiquiri",
+   "alias": [],
+   "variante_von": "daiquiri",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "mango",
+     "menge": 6,
+     "einheit": "Stücke",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit einer Tasse Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Ohne Mixer: Frucht-Daiquiri mit Mangosaft nehmen.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "spicy_margarita",
+   "name": "Spicy Margarita",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "agavendicksaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "jalapeno",
+     "menge": 2,
+     "einheit": "Scheiben",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Glasrand"
+    }
+   ],
+   "zubereitung": "Jalapeño im Shaker andrücken, Rest und Eis dazu, shaken, auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "sauer",
+    "scharf"
+   ]
+  },
+  {
+   "id": "pineapple_margarita",
+   "name": "Ananas-Margarita",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Glasrand"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "mojito_royal",
+   "name": "Mojito Royal",
+   "alias": [],
+   "variante_von": "mojito",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Mojito, aber mit Prosecco statt Soda auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "frisch",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "berry_mojito",
+   "name": "Himbeer-Mojito",
+   "alias": [],
+   "variante_von": "mojito",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "himbeeren",
+     "menge": 6,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Mojito, Himbeeren mit der Limette zerdrücken.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer",
+    "frisch"
+   ]
+  },
+  {
+   "id": "maracuja_mojito",
+   "name": "Maracuja-Mojito",
+   "alias": [],
+   "variante_von": "mojito",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 1,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 8,
+     "einheit": "Blätter",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "maracujasaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Mojito, Maracujasaft vor dem Auffüllen dazu.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer",
+    "frisch"
+   ]
+  },
+  {
+   "id": "erdbeer_caipirinha",
+   "name": "Erdbeer-Caipirinha",
+   "alias": [],
+   "variante_von": "caipirinha",
+   "alkoholisch": true,
+   "basis": "Cachaça",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "cachaca",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 0.5,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 4,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Limette, Erdbeeren und Zucker zerdrücken, Crushed Ice und Cachaça dazu, umrühren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "maracuja_caipirinha",
+   "name": "Maracuja-Caipirinha",
+   "alias": [],
+   "variante_von": "caipirinha",
+   "alkoholisch": true,
+   "basis": "Cachaça",
+   "technik": "muddeln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "cachaca",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brauner_zucker",
+     "menge": 2,
+     "einheit": "TL",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "maracujasaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Wie Caipirinha, Maracujasaft zum Schluss dazu.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "chi_chi",
+   "name": "Chi Chi",
+   "alias": [],
+   "variante_von": "pina_colada",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananas",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Piña Colada, mit Wodka statt Rum.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "strawberry_colada",
+   "name": "Strawberry Colada",
+   "alias": [],
+   "variante_von": "pina_colada",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 4,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig"
+   ]
+  },
+  {
+   "id": "bahama_mama",
+   "name": "Bahama Mama",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Hurricane-Glas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_braun",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoslikoer",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananassaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grenadine",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ananas",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Mengen je nach Quelle unterschiedlich.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß"
+   ]
+  },
+  {
+   "id": "new_york_sour",
+   "name": "New York Sour",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "rotwein",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "zum Schluss vorsichtig obenauf"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Wie Whiskey Sour, Rotwein über einen Löffelrücken obenauf gießen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "pisco_sour",
+   "name": "Pisco Sour",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Pisco",
+   "technik": "schuetteln",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "pisco",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "angostura",
+     "menge": 3,
+     "einheit": "Spritzer",
+     "wesentlich": false,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Erst ohne Eis shaken (Dry Shake), dann mit Eis, abseihen, Angostura auf den Schaum.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "midori_sour",
+   "name": "Midori Sour",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "melonenlikoer",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wodka",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Alles außer Soda mit Eis shaken, auf Eis abseihen, optional mit Soda auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "john_collins",
+   "name": "John Collins",
+   "alias": [],
+   "variante_von": "tom_collins",
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Tom Collins, mit Bourbon.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "vodka_collins",
+   "name": "Vodka Collins",
+   "alias": [],
+   "variante_von": "tom_collins",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Tom Collins, mit Wodka.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "lynchburg_lemonade",
+   "name": "Lynchburg Lemonade",
+   "alias": [],
+   "variante_von": "tom_collins",
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "bourbon",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "klassisch Jack Daniel's"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronenlimo",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Alles auf Eis, mit Zitronenlimo auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "vodka_martini",
+   "name": "Vodka Martini",
+   "alias": [],
+   "variante_von": "dry_martini",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "ruehren",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Martiniglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wermut_trocken",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "olive",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Mit Eis kalt rühren, abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "kräftig",
+    "trocken"
+   ]
+  },
+  {
+   "id": "dirty_martini",
+   "name": "Dirty Martini",
+   "alias": [],
+   "variante_von": "dry_martini",
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "ruehren",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Martiniglas",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "wodka"
+     ]
+    },
+    {
+     "zutat": "wermut_trocken",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "olive",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "Olivenlake"
+    },
+    {
+     "zutat": "olive",
+     "menge": 2,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Mit Eis kalt rühren, abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "kräftig",
+    "salzig"
+   ]
+  },
+  {
+   "id": "vodka_gimlet",
+   "name": "Vodka Gimlet",
+   "alias": [],
+   "variante_von": "gimlet",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß-sauer",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "colorado_bulldog",
+   "name": "Colorado Bulldog",
+   "alias": [],
+   "variante_von": "black_russian",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kaffeelikoer",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cola",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie White Russian, mit einem Schuss Cola obenauf.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "Kaffee",
+    "cremig",
+    "süß"
+   ]
+  },
+  {
+   "id": "mudslide",
+   "name": "Mudslide",
+   "alias": [],
+   "variante_von": "black_russian",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kaffeelikoer",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "irish_cream",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sahne",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "Kaffee",
+    "cremig",
+    "süß"
+   ]
+  },
+  {
+   "id": "godfather",
+   "name": "Godfather",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Whiskey",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "whisky",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "amaretto",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Beides auf Eis, umrühren.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "godmother"
+   ],
+   "geschmack": [
+    "kräftig",
+    "süß",
+    "nussig"
+   ]
+  },
+  {
+   "id": "godmother",
+   "name": "Godmother",
+   "alias": [],
+   "variante_von": "godfather",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "amaretto",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Beides auf Eis, umrühren.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "nussig"
+   ]
+  },
+  {
+   "id": "blue_lagoon",
+   "name": "Blue Lagoon",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "blue_curacao",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronenlimo",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles auf Eis, mit Zitronenlimo auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "horses_neck",
+   "name": "Horse's Neck",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Cognac",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "cognac",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_ale",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "angostura",
+     "menge": 2,
+     "einheit": "Spritzer",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Spirale",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Cognac auf Eis, mit Ginger Ale auffüllen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "long_beach",
+   "name": "Long Beach Iced Tea",
+   "alias": [],
+   "variante_von": "long_island",
+   "alkoholisch": true,
+   "basis": "Mehrere",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "gin",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "rum_weiss",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tequila",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "cranberrysaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wie Long Island, mit Cranberrysaft statt Cola.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "bloody_maria",
+   "name": "Bloody Maria",
+   "alias": [],
+   "variante_von": "bloody_mary",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tomatensaft",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "worcester",
+     "menge": 2,
+     "einheit": "Spritzer",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tabasco",
+     "menge": 1,
+     "einheit": "Spritzer",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "sellerie",
+     "menge": 1,
+     "einheit": "Stange",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Bloody Mary, mit Tequila.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "salzig"
+   ]
+  },
+  {
+   "id": "london_mule",
+   "name": "London Mule (Gin Mule)",
+   "alias": [],
+   "variante_von": "moscow_mule",
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Kupferbecher oder Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "gurke",
+     "menge": 2,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Moscow Mule, mit Gin.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "rum_mule",
+   "name": "Rum Mule",
+   "alias": [],
+   "variante_von": "moscow_mule",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Kupferbecher oder Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_braun",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_beer",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Wie Moscow Mule, mit braunem Rum.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "sauer",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "rossini",
+   "name": "Rossini",
+   "alias": [],
+   "variante_von": "bellini",
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Pürierstab oder Mixer"
+   ],
+   "glas": "Sektflöte",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "erdbeeren",
+     "menge": 4,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "notiz": "püriert"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Erdbeeren pürieren, in die Flöte, mit Prosecco auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": "Ohne Pürierstab: 2 cl Erdbeersirup.",
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "poinsettia",
+   "name": "Poinsettia",
+   "alias": [],
+   "variante_von": "mimosa",
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Sektflöte",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "cranberrysaft",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "triple_sec",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Cranberrysaft (und Likör) in die Flöte, mit Prosecco auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "virgin_strawberry_daiquiri",
+   "name": "Virgin Strawberry Daiquiri",
+   "alias": [],
+   "variante_von": "daiquiri",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Cocktailschale",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "erdbeeren",
+     "menge": 6,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 2.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "virgin_margarita",
+   "name": "Virgin Margarita",
+   "alias": [],
+   "variante_von": "margarita",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "limettensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 6,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "agavendicksaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Glasrand"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, abseihen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "virgin_paloma",
+   "name": "Virgin Paloma",
+   "alias": [],
+   "variante_von": "paloma",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "limettensaft",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruitlimo",
+     "menge": 15,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Glasrand"
+    }
+   ],
+   "zubereitung": "Limette auf Eis, mit Grapefruitlimonade auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "sauer",
+    "herb"
+   ]
+  },
+  {
+   "id": "virgin_hugo",
+   "name": "Virgin Hugo",
+   "alias": [],
+   "variante_von": "hugo",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "holundersirup",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 15,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "minze",
+     "menge": 1,
+     "einheit": "Zweig",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Sirup und Minze ins Glas, Eis, mit Soda auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "frisch",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "virgin_colada_erdbeer",
+   "name": "Virgin Strawberry Colada",
+   "alias": [],
+   "variante_von": "pina_colada",
+   "alkoholisch": false,
+   "basis": "alkoholfrei",
+   "technik": "mixer",
+   "schwierigkeit": 3,
+   "extra_ausstattung": [
+    "Standmixer"
+   ],
+   "glas": "Hurricane-Glas",
+   "eis": "Crushed",
+   "zutaten": [
+    {
+     "zutat": "ananassaft",
+     "menge": 8,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "kokoscreme",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "erdbeeren",
+     "menge": 4,
+     "einheit": "Stück",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Crushed Ice im Mixer glatt mixen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "cremig",
+    "fruchtig"
+   ]
+  }
+ ]
+}

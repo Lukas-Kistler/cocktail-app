@@ -1,0 +1,5 @@
+node_modules
+dist
+bilder/
+*.log
+.DS_Store
