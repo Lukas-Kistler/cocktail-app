@@ -1,5 +1,5 @@
 {
- "version": "0.3",
+ "version": "0.4",
  "stand": "2026-12-17",
  "legende": {
   "schwierigkeit": {
@@ -189,7 +189,8 @@
    "kategorie": "Likör",
    "alkoholisch": true,
    "ersatz": [
-    "brombeerlikoer"
+    "brombeerlikoer",
+    "wildfrucht_likoer"
    ]
   },
   {
@@ -198,7 +199,8 @@
    "kategorie": "Likör",
    "alkoholisch": true,
    "ersatz": [
-    "creme_de_cassis"
+    "creme_de_cassis",
+    "wildfrucht_likoer"
    ]
   },
   {
@@ -789,6 +791,53 @@
    "ersatz": [
     "himbeersirup"
    ]
+  },
+  {
+   "id": "apricot_brandy",
+   "name": "Apricot Brandy (Aprikosenlikör)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "pink_grapefruit_likoer",
+   "name": "Pink-Grapefruit-Likör",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "wildfrucht_likoer",
+   "name": "Wildfrucht-Likör (Beerenlikör)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": [
+    "creme_de_cassis",
+    "brombeerlikoer"
+   ]
+  },
+  {
+   "id": "ramazzotti",
+   "name": "Ramazzotti (Amaro)",
+   "kategorie": "Likör",
+   "alkoholisch": true,
+   "ersatz": []
+  },
+  {
+   "id": "energy",
+   "name": "Energy Drink (z.B. Bull)",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": []
+  },
+  {
+   "id": "bitter_lemon",
+   "name": "Bitter Lemon",
+   "kategorie": "Filler",
+   "alkoholisch": false,
+   "ersatz": [
+    "tonic"
+   ]
   }
  ],
  "rezepte": [
@@ -1059,7 +1108,10 @@
      "einheit": "cl",
      "wesentlich": true,
      "rolle": "zutat",
-     "auffuellen": true
+     "auffuellen": true,
+     "ersatz": [
+      "energy"
+     ]
     },
     {
      "zutat": "soda",
@@ -3571,7 +3623,9 @@
    "quelle": "Standardrezept",
    "status": "neu",
    "hinweis": null,
-   "varianten": [],
+   "varianten": [
+    "gin_ginger"
+   ],
    "geschmack": [
     "herb",
     "prickelnd"
@@ -4387,7 +4441,9 @@
    "hinweis": null,
    "varianten": [
     "campari_spritz",
-    "limoncello_spritz"
+    "limoncello_spritz",
+    "pink_grapefruit_spritz",
+    "wildfrucht_spritz"
    ],
    "geschmack": [
     "herb",
@@ -4650,7 +4706,8 @@
    "status": "neu",
    "hinweis": null,
    "varianten": [
-    "kir_royal"
+    "kir_royal",
+    "wildfrucht_royal"
    ],
    "geschmack": [
     "fruchtig",
@@ -4859,7 +4916,9 @@
    "quelle": "IBA",
    "status": "neu",
    "hinweis": null,
-   "varianten": [],
+   "varianten": [
+    "rum_cola"
+   ],
    "geschmack": [
     "prickelnd",
     "kräftig"
@@ -5611,7 +5670,8 @@
    "status": "neu",
    "hinweis": null,
    "varianten": [
-    "virgin_paloma"
+    "virgin_paloma",
+    "pink_paloma"
    ],
    "geschmack": [
     "fruchtig",
@@ -5785,7 +5845,8 @@
     "gold_rush",
     "new_york_sour",
     "pisco_sour",
-    "midori_sour"
+    "midori_sour",
+    "apricot_sour"
    ],
    "geschmack": [
     "süß-sauer"
@@ -8508,7 +8569,10 @@
      "einheit": "cl",
      "wesentlich": true,
      "rolle": "zutat",
-     "auffuellen": true
+     "auffuellen": true,
+     "ersatz": [
+      "energy"
+     ]
     },
     {
      "zutat": "zitrone",
@@ -9163,6 +9227,886 @@
    "geschmack": [
     "cremig",
     "fruchtig"
+   ]
+  },
+  {
+   "id": "wodka_energy",
+   "name": "Wodka Energy",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "energy",
+     "menge": 16,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wodka auf Eis, mit Energy Drink auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "rum_energy",
+    "blue_energy"
+   ],
+   "geschmack": [
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "rum_energy",
+   "name": "Rum Energy",
+   "alias": [],
+   "variante_von": "wodka_energy",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_weiss",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "rum_braun"
+     ]
+    },
+    {
+     "zutat": "energy",
+     "menge": 16,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Spalte",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Rum auf Eis, mit Energy Drink auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "blue_energy",
+   "name": "Blue Energy",
+   "alias": [],
+   "variante_von": "wodka_energy",
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "blue_curacao",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "energy",
+     "menge": 14,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "auffuellen": true
+    }
+   ],
+   "zubereitung": "Wodka und Blue Curaçao auf Eis, mit Energy Drink auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "wodka_lemon",
+   "name": "Wodka Lemon",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Wodka",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "wodka",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "bitter_lemon",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wodka auf Eis, mit Bitter Lemon auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "gin_bitter_lemon"
+   ],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "gin_bitter_lemon",
+   "name": "Gin Bitter Lemon",
+   "alias": [],
+   "variante_von": "wodka_lemon",
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "bitter_lemon",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitrone",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Gin auf Eis, mit Bitter Lemon auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "rum_cola",
+   "name": "Rum Cola",
+   "alias": [],
+   "variante_von": "cuba_libre",
+   "alkoholisch": true,
+   "basis": "Rum",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "rum_braun",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat",
+     "ersatz": [
+      "rum_weiss"
+     ]
+    },
+    {
+     "zutat": "cola",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Rum auf Eis, mit Cola auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "süß",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "tequila_tonic",
+   "name": "Tequila Tonic",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tonic",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Spalte",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Tequila und Limette auf Eis, mit Tonic auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "gin_ginger",
+   "name": "Gin Ginger",
+   "alias": [],
+   "variante_von": "gin_tonic",
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_ale",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "gurke",
+     "menge": 2,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    },
+    {
+     "zutat": "limette",
+     "menge": 1,
+     "einheit": "Spalte",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Gin auf Eis, mit Ginger Ale auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "würzig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "paradise",
+   "name": "Paradise",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Gin",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Cocktailschale",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "gin",
+     "menge": 3.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "apricot_brandy",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken und abseihen.",
+   "quelle": "IBA",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "kräftig"
+   ]
+  },
+  {
+   "id": "apricot_sour",
+   "name": "Apricot Sour",
+   "alias": [],
+   "variante_von": "whiskey_sour",
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "schuetteln",
+   "schwierigkeit": 2,
+   "extra_ausstattung": [],
+   "glas": "Tumbler",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "apricot_brandy",
+     "menge": 4.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zitronensaft",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "zuckersirup",
+     "menge": 1,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "eiweiss",
+     "menge": 1,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Alles mit Eis shaken, auf Eis abseihen. Mit Eiweiß: erst ohne Eis shaken.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer"
+   ]
+  },
+  {
+   "id": "apricot_orange",
+   "name": "Apricot Orange",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "apricot_brandy",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orangensaft",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat",
+     "auffuellen": true
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Apricot Brandy und Orangensaft auf Eis, optional mit Soda toppen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß"
+   ]
+  },
+  {
+   "id": "pink_grapefruit_spritz",
+   "name": "Pink Grapefruit Spritz",
+   "alias": [],
+   "variante_von": "aperol_spritz",
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "prosecco",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "pink_grapefruit_likoer",
+     "menge": 5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruit",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Aperol Spritz, mit Pink-Grapefruit-Likör.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "pink_grapefruit_tonic",
+   "name": "Pink Grapefruit Tonic",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrink- oder Ballonglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "pink_grapefruit_likoer",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "gin",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": false,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tonic",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruit",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Likör (und optional Gin) auf Eis, mit Tonic auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "herb",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "pink_paloma",
+   "name": "Pink Paloma",
+   "alias": [],
+   "variante_von": "paloma",
+   "alkoholisch": true,
+   "basis": "Tequila",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "tequila",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "pink_grapefruit_likoer",
+     "menge": 2,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "limettensaft",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "grapefruitlimo",
+     "menge": 10,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "salz",
+     "menge": null,
+     "einheit": null,
+     "wesentlich": false,
+     "rolle": "rand",
+     "notiz": "Salzrand"
+    }
+   ],
+   "zubereitung": "Tequila, Likör und Limette auf Eis, mit Grapefruitlimonade auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "süß-sauer",
+    "herb"
+   ]
+  },
+  {
+   "id": "wildfrucht_spritz",
+   "name": "Wildfrucht Spritz",
+   "alias": [],
+   "variante_von": "aperol_spritz",
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Weinglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "prosecco",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "wildfrucht_likoer",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "soda",
+     "menge": 3,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "brombeeren",
+     "menge": 3,
+     "einheit": "Stück",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Wie Aperol Spritz, mit Wildfrucht-Likör.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "wildfrucht_royal",
+   "name": "Wildfrucht Royal",
+   "alias": [],
+   "variante_von": "kir",
+   "alkoholisch": true,
+   "basis": "Wein",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Sektflöte",
+   "eis": "ohne",
+   "zutaten": [
+    {
+     "zutat": "wildfrucht_likoer",
+     "menge": 1.5,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "prosecco",
+     "menge": 9,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    }
+   ],
+   "zubereitung": "Likör in die Sektflöte, mit kaltem Sekt auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "fruchtig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "ramazzotti_ginger",
+   "name": "Ramazzotti Ginger",
+   "alias": [],
+   "variante_von": null,
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "ramazzotti",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "ginger_ale",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Ramazzotti auf Eis, mit Ginger Ale auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [
+    "ramazzotti_tonic"
+   ],
+   "geschmack": [
+    "herb",
+    "würzig",
+    "prickelnd"
+   ]
+  },
+  {
+   "id": "ramazzotti_tonic",
+   "name": "Ramazzotti Tonic",
+   "alias": [],
+   "variante_von": "ramazzotti_ginger",
+   "alkoholisch": true,
+   "basis": "Likör",
+   "technik": "bauen",
+   "schwierigkeit": 1,
+   "extra_ausstattung": [],
+   "glas": "Longdrinkglas",
+   "eis": "Würfel",
+   "zutaten": [
+    {
+     "zutat": "ramazzotti",
+     "menge": 4,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "tonic",
+     "menge": 12,
+     "einheit": "cl",
+     "wesentlich": true,
+     "rolle": "zutat"
+    },
+    {
+     "zutat": "orange",
+     "menge": 1,
+     "einheit": "Scheibe",
+     "wesentlich": false,
+     "rolle": "deko"
+    }
+   ],
+   "zubereitung": "Ramazzotti auf Eis, mit Tonic auffüllen.",
+   "quelle": "Standardrezept",
+   "status": "neu",
+   "hinweis": null,
+   "varianten": [],
+   "geschmack": [
+    "herb",
+    "prickelnd"
    ]
   }
  ]
