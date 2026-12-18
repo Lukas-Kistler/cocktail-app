@@ -2,6 +2,7 @@
   import { registerSW } from 'virtual:pwa-register'
   import { route } from './lib/router.svelte.js'
   import { db } from './lib/store.svelte.js'
+  import './lib/sync.svelte.js'
   import TabBar from './components/TabBar.svelte'
   import List from './routes/List.svelte'
   import Detail from './routes/Detail.svelte'

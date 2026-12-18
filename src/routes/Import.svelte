@@ -5,6 +5,19 @@
   import { route, go } from '../lib/router.svelte.js'
   import { zutat, zutatName } from '../lib/catalog.svelte.js'
   import { unpack } from '../lib/share.js'
+  import { sync, joinSync, normalizeCode } from '../lib/sync.svelte.js'
+
+  const syncCode = $derived(normalizeCode(route.query.get('s')))
+  let syncErr = $state('')
+  async function takeSync() {
+    syncErr = ''
+    try {
+      await joinSync(syncCode)
+      go('/')
+    } catch (e) {
+      syncErr = e?.code === 'permission-denied' ? 'Zugriff verweigert' : e.message || 'Fehlgeschlagen'
+    }
+  }
 
   const prof = $derived(route.query.get('p') ? unpack(route.query.get('p')) : null)
   const rec = $derived(route.query.get('r') ? unpack(route.query.get('r')) : null)
@@ -25,7 +38,21 @@
 
 <main class="page">
   <header><Emblem /></header>
-  {#if prof}
+  {#if syncCode}
+    <div class="card box stack">
+      <span class="section-label">Geräte abgleichen</span>
+      {#if sync.code === syncCode}
+        <p class="muted">Dieses Gerät ist bereits verbunden.</p>
+        <a class="btn block" href="#/">Zur App</a>
+      {:else}
+        <h1>Gerät verbinden</h1>
+        <p class="muted">Ab jetzt werden Bestand, Favoriten, Bewertungen, eigene Cocktails und Party-Auswahl mit deinen anderen Geräten abgeglichen. Die Daten auf diesem Gerät werden dabei ersetzt.</p>
+        {#if syncErr}<p class="err" role="alert">{syncErr}</p>{/if}
+        <button class="btn solid block" onclick={takeSync}>Verbinden</button>
+        <a class="btn block" href="#/">Abbrechen</a>
+      {/if}
+    </div>
+  {:else if prof}
     <div class="card box stack">
       <span class="section-label">Bestand übernehmen</span>
       <h1>{prof.n}</h1>
@@ -51,4 +78,5 @@
   .box { padding: 20px; }
   h1 { font-family: var(--serif); font-size: 28px; }
   p { margin: 0; line-height: 1.5; }
+  .err { color: var(--warn); }
 </style>
