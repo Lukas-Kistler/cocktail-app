@@ -13,6 +13,18 @@ service cloud.firestore {
         && request.resource.data.t is int;
       allow list, delete: if false;
     }
+    // Live-Karte: nur lesbare Kopie eines Bestands für Gäste (Kennung = Hash des Sync-Codes).
+    match /cards/{card} {
+      allow get: if true;
+      allow create, update: if card.size() == 24
+        && request.resource.data.keys().hasOnly(['name', 'items', 't'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 60
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 400
+        && request.resource.data.t is int;
+      allow list, delete: if false;
+    }
     // Bewertungen und Kommentare: ein Eintrag pro Gerät und Cocktail, für alle lesbar.
     match /reviews/{cocktail}/entries/{device} {
       allow read: if true;

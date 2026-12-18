@@ -5,9 +5,15 @@
   import { db, activeProfile, newId } from '../lib/store.svelte.js'
   import { zutaten, KATEGORIEN, recipes, bestand, einkaufstipps } from '../lib/catalog.svelte.js'
   import { profileLink } from '../lib/share.js'
-  import { status, startSync, stopSync, syncCode, syncLink } from '../lib/sync.svelte.js'
+  import { status, startSync, stopSync, syncCode, syncLink, liveCardLink } from '../lib/sync.svelte.js'
 
   let copyMode = $state(false)
+  let liveUrl = $state('')
+  let liveErr = $state('')
+  async function showLive() {
+    liveErr = ''
+    try { liveUrl = await liveCardLink(p) } catch { liveErr = 'Live-Karte konnte nicht erstellt werden (Internet?)' }
+  }
   const st = $derived(p.sync ? status[p.sync] : null)
   const stText = $derived(
     !st ? '' :
@@ -75,7 +81,7 @@
       <h1 class="title left">Bestand</h1>
     </div>
     <span class="spacer"></span>
-    <button class="chip" onclick={() => { copyMode = false; shareOpen = true }}><Icon name="share" size={14} /> Teilen</button>
+    <button class="chip" onclick={() => { copyMode = false; liveUrl = ''; shareOpen = true }}><Icon name="share" size={14} /> Teilen</button>
   </header>
 
   <div class="chips">
@@ -142,7 +148,11 @@
 </main>
 
 <Sheet bind:open={shareOpen} title="Bestand „{p.name}“ teilen">
-  {#if copyMode}
+  {#if liveUrl}
+    <ShareBox url={liveUrl} title="Cocktail-Karte {p.name}" hint="Live-Karte für „{p.name}“: zeigt Gästen immer, was mit diesem Bestand gerade mixbar ist. Der Link bleibt gleich, du kannst den Code also ausdrucken oder den Link auf einen NFC-Sticker schreiben. Gäste können den Bestand darüber nicht ändern." />
+    <a class="btn block" href={liveUrl.slice(liveUrl.indexOf('#'))}>Karte ansehen</a>
+    <button class="link muted" onclick={() => (liveUrl = '')}>Zurück</button>
+  {:else if copyMode}
     <ShareBox url={profileLink(p)} title="Bestand {p.name}" hint="Einmalige Kopie: Wer den Link öffnet, bekommt den aktuellen Stand als eigenes Profil. Spätere Änderungen werden nicht übertragen." />
     <button class="link muted" onclick={() => (copyMode = false)}>Zurück zum gemeinsamen Bestand</button>
   {:else if p.sync}
@@ -152,11 +162,15 @@
       <button class="btn spacer" disabled={st?.state === 'busy'} onclick={() => syncCode(p.sync)}>Jetzt abgleichen</button>
       <button class="btn spacer" onclick={endSync}>Beenden</button>
     </div>
+    <button class="btn block" onclick={showLive}>Live-Karte für Gäste</button>
+    {#if liveErr}<p class="status err">{liveErr}</p>{/if}
   {:else}
     <div class="stack">
       <p class="muted">Gemeinsamer Bestand: Alle verbundenen Geräte sehen dieselben Zutaten in diesem Profil, Änderungen werden automatisch übertragen. Favoriten und alles andere bleiben pro Gerät.</p>
       <button class="btn solid block" onclick={() => startSync(p)}>Gemeinsam nutzen</button>
       <button class="btn block" onclick={() => (copyMode = true)}>Nur eine Kopie verschicken</button>
+      <button class="btn block" onclick={showLive}>Live-Karte für Gäste</button>
+      {#if liveErr}<p class="status err">{liveErr}</p>{/if}
     </div>
   {/if}
 </Sheet>

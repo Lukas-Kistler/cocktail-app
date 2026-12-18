@@ -55,6 +55,29 @@ function newCode() {
 
 export const syncLink = (p) => appUrl('/import?s=' + p.sync)
 
+// Live-Karte: eine nur lesbare Kopie des Bestands unter einer eigenen Kennung,
+// abgeleitet aus dem Sync-Code (alle verbundenen Geräte kommen auf dieselbe Kennung).
+// Gäste sehen so die Karte, ohne den Sync-Code und damit den Bestand ändern zu können.
+export async function cardId(code) {
+  const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('karte:' + code))
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 24)
+}
+
+async function writeCard(p) {
+  try {
+    await setDoc(doc(store(), 'cards', await cardId(p.sync)), { name: p.name, items: [...p.items], t: p.t || Date.now() })
+  } catch (e) {
+    console.error(e)
+  }
+}
+
+// Link der Live-Karte; startet bei Bedarf den gemeinsamen Bestand
+export async function liveCardLink(p) {
+  if (!p.sync) await startSync(p)
+  await writeCard(p)
+  return appUrl('/ort/' + (await cardId(p.sync)))
+}
+
 const errText = (e) =>
   e?.code === 'permission-denied' ? 'Zugriff verweigert (Datenbank-Regeln prüfen)' : e?.message?.startsWith('Diesen') ? e.message : 'Abgleich fehlgeschlagen'
 
@@ -80,6 +103,7 @@ export async function syncCode(code) {
       applying = false
     } else if (!remote || lt > rt) {
       await setDoc(ref(code), { name: p.name, items: [...p.items], t: lt || Date.now(), v: 1 })
+      writeCard(p)
     }
     status[code] = { state: 'ok', last: Date.now(), error: '' }
   } catch (e) {

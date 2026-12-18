@@ -1,5 +1,4 @@
 <script>
-  import { untrack } from 'svelte'
   import Thumb from '../components/Thumb.svelte'
   import Icon from '../components/Icon.svelte'
   import Sheet from '../components/Sheet.svelte'
@@ -9,7 +8,7 @@
   import { recipes, bestand, lineStatus, ersatzText, zutatName, ausstattung } from '../lib/catalog.svelte.js'
   import { menge, schritte, EIS } from '../lib/format.js'
   import { recipeLink } from '../lib/share.js'
-  import { reviews, loadReviews, saveReview } from '../lib/reviews.svelte.js'
+  import Reviews from '../components/Reviews.svelte'
 
   let { id } = $props()
   const r = $derived(recipes.get(id))
@@ -38,23 +37,6 @@
     markMixed(id)
     mixed = true
   }
-  const rv = $derived(reviews[id])
-  let commentDraft = $state(db.comments[id] ?? '')
-  let nameDraft = $state(db.reviewName ?? '')
-  let saved = $state('')
-  $effect(() => { const cid = id; untrack(() => loadReviews(cid)) })
-
-  function rate(v) {
-    db.ratings[id] = rating === v ? 0 : v
-    saveReview(id)
-  }
-  async function sendComment() {
-    db.comments[id] = commentDraft.trim()
-    db.reviewName = nameDraft.trim()
-    const ok = await saveReview(id)
-    saved = ok ? 'Gespeichert' : 'Wird gesendet, sobald du online bist'
-  }
-  const datum = (t) => new Date(t).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: '2-digit' })
   function remove() {
     if (!confirm(`„${r.name}“ löschen?`)) return
     db.own = db.own.filter((x) => x.id !== id)
@@ -146,48 +128,7 @@
         </section>
       {/if}
 
-      <section class="box plain">
-        <div class="row">
-          <span class="section-label">Bewertungen</span>
-          <span class="spacer"></span>
-          {#if rv?.n}<span class="avg"><Icon name="star" size={15} fill={true} /> {rv.avg.toFixed(1).replace('.', ',')} <span class="muted">· {rv.n}</span></span>{/if}
-        </div>
-        <span class="muted small">Deine Bewertung</span>
-        <div class="stars" role="group" aria-label="Deine Bewertung">
-          {#each [1, 2, 3, 4, 5] as v}
-            <button aria-label="{v} von 5 Sternen" aria-pressed={rating >= v} onclick={() => rate(v)}>
-              <Icon name="star" size={26} fill={rating >= v} stroke={1.2} />
-            </button>
-          {/each}
-        </div>
-        <label class="fld">
-          <span class="muted small">Kommentar (für alle sichtbar)</span>
-          <textarea class="field" rows="2" maxlength="500" bind:value={commentDraft}></textarea>
-        </label>
-        <div class="row">
-          <input class="field" placeholder="Dein Vorname" maxlength="30" aria-label="Dein Vorname" bind:value={nameDraft} />
-          <button class="btn solid" onclick={sendComment}>Senden</button>
-        </div>
-        {#if saved}<span class="muted small" role="status">{saved}</span>{/if}
-
-        {#if rv?.comments?.length}
-          <div class="comments">
-            {#each rv.comments as c}
-              <div class="comment">
-                <div class="row">
-                  <span class="cname">{c.name}{c.own ? ' (du)' : ''}</span>
-                  {#if c.stars}<span class="gold small">{'★'.repeat(c.stars)}</span>{/if}
-                  <span class="spacer"></span>
-                  <span class="muted small">{datum(c.t)}</span>
-                </div>
-                <p>{c.text}</p>
-              </div>
-            {/each}
-          </div>
-        {:else if rv?.state === 'offline'}
-          <span class="muted small">Kommentare werden geladen, sobald du online bist.</span>
-        {/if}
-      </section>
+      <Reviews {id} />
 
       <section class="box plain">
         <span class="section-label">Meine Notiz</span>

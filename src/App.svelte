@@ -13,6 +13,8 @@
   import Import from './routes/Import.svelte'
   import Settings from './routes/Settings.svelte'
   import Editor from './routes/Editor.svelte'
+  import Ort from './routes/Ort.svelte'
+  import Gast from './routes/Gast.svelte'
 
   // Dark Mode: folgt dem Gerät, außer es ist fest eingestellt
   const mq = matchMedia('(prefers-color-scheme: light)')
@@ -41,6 +43,10 @@
   <Party />
 {:else if p[0] === 'karte'}
   <Karte />
+{:else if p[0] === 'ort' && p[1]}
+  {#key p[1]}<Ort id={p[1]} />{/key}
+{:else if p[0] === 'gast' && p[1]}
+  {#key p[1]}<Gast id={p[1]} />{/key}
 {:else if p[0] === 'favoriten'}
   <Favoriten />
 {:else if p[0] === 'import'}
