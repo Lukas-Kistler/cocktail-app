@@ -8,6 +8,7 @@
   import { recipes, bestand, lineStatus, ersatzText, zutatName, ausstattung } from '../lib/catalog.svelte.js'
   import { menge, schritte, EIS } from '../lib/format.js'
   import { recipeLink } from '../lib/share.js'
+  import { groupRating } from '../lib/sync.svelte.js'
 
   let { id } = $props()
   const r = $derived(recipes.get(id))
@@ -21,6 +22,7 @@
   const base = $derived(r?.variante_von ? recipes.get(r.variante_von) : null)
   const family = $derived(r ? (base ? [base, ...recipes.variantsOf(base.id)] : recipes.variantsOf(r.id)).filter((x) => x.id !== r.id) : [])
   const rating = $derived(db.ratings[id] ?? 0)
+  const group = $derived(groupRating(id))
 
   function lineInfo(l) {
     if (bestand.empty || !l.wesentlich) return null
@@ -139,6 +141,7 @@
             </button>
           {/each}
         </div>
+        {#if group}<span class="muted small">Gemeinsamer Bestand: Ø {group.avg.toFixed(1).replace('.', ',')} · {group.n} {group.n === 1 ? 'Bewertung' : 'Bewertungen'}</span>{/if}
       </section>
 
       <div class="row actions">

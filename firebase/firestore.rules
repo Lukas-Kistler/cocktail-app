@@ -13,6 +13,16 @@ service cloud.firestore {
         && request.resource.data.items.size() <= 400
         && request.resource.data.t is int;
       allow list, delete: if false;
+
+      // Bewertungen: eine Datei pro Gerät, alle im gemeinsamen Bestand können sie lesen
+      match /ratings/{device} {
+        allow read: if code.size() == 29;
+        allow create, update: if code.size() == 29 && device.size() >= 8 && device.size() <= 40
+          && request.resource.data.keys().hasOnly(['r', 't'])
+          && request.resource.data.r is map
+          && request.resource.data.r.size() <= 400;
+        allow delete: if false;
+      }
     }
   }
 }
