@@ -1,14 +1,17 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Geräte-Abgleich: ein Dokument pro Sync-Code. Nur wer den Code kennt, kommt an die Daten.
+    // Gemeinsamer Bestand: ein Dokument pro Sync-Code (Name + Zutaten eines Profils).
+    // Nur wer den Code kennt, kommt an die Daten. Auflisten und Löschen ist nicht erlaubt.
     match /sync/{code} {
-      allow get: if code.size() >= 29;
-      allow create, update: if code.size() >= 29
-        && request.resource.data.keys().hasOnly(['data', 't', 'v'])
-        && request.resource.data.data is string
-        && request.resource.data.data.size() < 800000;
-      // Auflisten und Löschen ist nicht erlaubt
+      allow get: if code.size() == 29;
+      allow create, update: if code.size() == 29
+        && request.resource.data.keys().hasOnly(['name', 'items', 't', 'v'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 60
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 400
+        && request.resource.data.t is int;
       allow list, delete: if false;
     }
   }

@@ -5,6 +5,20 @@
   import { db, activeProfile, newId } from '../lib/store.svelte.js'
   import { zutaten, KATEGORIEN, recipes, bestand, einkaufstipps } from '../lib/catalog.svelte.js'
   import { profileLink } from '../lib/share.js'
+  import { status, startSync, stopSync, syncCode, syncLink } from '../lib/sync.svelte.js'
+
+  let copyMode = $state(false)
+  const st = $derived(p.sync ? status[p.sync] : null)
+  const stText = $derived(
+    !st ? '' :
+    st.state === 'busy' ? 'Wird abgeglichen …' :
+    st.state === 'error' ? st.error :
+    st.state === 'offline' ? 'Offline, wird später abgeglichen' :
+    st.last ? 'Abgeglichen um ' + new Date(st.last).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) : ''
+  )
+  function endSync() {
+    if (confirm('Abgleich für dieses Profil auf diesem Gerät beenden? Die Zutaten bleiben hier gespeichert.')) stopSync(p)
+  }
 
   let view = $state('zutaten')
   let q = $state('')
@@ -61,13 +75,13 @@
       <h1 class="title left">Bestand</h1>
     </div>
     <span class="spacer"></span>
-    <button class="chip" onclick={() => (shareOpen = true)}><Icon name="share" size={14} /> Teilen</button>
+    <button class="chip" onclick={() => { copyMode = false; shareOpen = true }}><Icon name="share" size={14} /> Teilen</button>
   </header>
 
   <div class="chips">
     {#each db.profiles as prof (prof.id)}
       <button class="chip" class:on={prof.id === db.active} onclick={() => (prof.id === db.active ? openEdit() : (db.active = prof.id))}>
-        {prof.name}{#if prof.id === db.active}<Icon name="edit" size={12} />{/if}
+        {prof.name}{#if prof.sync}<Icon name="sync" size={12} />{/if}{#if prof.id === db.active}<Icon name="edit" size={12} />{/if}
       </button>
     {/each}
     <button class="chip" aria-label="Neues Profil" onclick={addProfile}><Icon name="plus" size={14} /></button>
@@ -127,8 +141,24 @@
   {/if}
 </main>
 
-<Sheet bind:open={shareOpen} title="Bestand teilen">
-  <ShareBox url={profileLink(p)} title="Bestand {p.name}" hint="Wer den Link öffnet oder den Code scannt, kann das Profil „{p.name}“ übernehmen." />
+<Sheet bind:open={shareOpen} title="Bestand „{p.name}“ teilen">
+  {#if copyMode}
+    <ShareBox url={profileLink(p)} title="Bestand {p.name}" hint="Einmalige Kopie: Wer den Link öffnet, bekommt den aktuellen Stand als eigenes Profil. Spätere Änderungen werden nicht übertragen." />
+    <button class="link muted" onclick={() => (copyMode = false)}>Zurück zum gemeinsamen Bestand</button>
+  {:else if p.sync}
+    <ShareBox url={syncLink(p)} title="Bestand {p.name}" hint="Auf einem anderen Gerät den Code scannen oder den Link öffnen. Danach sind die Zutaten dieses Profils auf allen verbundenen Geräten gleich." />
+    {#if stText}<p class="status" class:err={st?.state === 'error'} role="status">{stText}</p>{/if}
+    <div class="row">
+      <button class="btn spacer" disabled={st?.state === 'busy'} onclick={() => syncCode(p.sync)}>Jetzt abgleichen</button>
+      <button class="btn spacer" onclick={endSync}>Beenden</button>
+    </div>
+  {:else}
+    <div class="stack">
+      <p class="muted">Gemeinsamer Bestand: Alle verbundenen Geräte sehen dieselben Zutaten in diesem Profil, Änderungen werden automatisch übertragen. Favoriten und alles andere bleiben pro Gerät.</p>
+      <button class="btn solid block" onclick={() => startSync(p)}>Gemeinsam nutzen</button>
+      <button class="btn block" onclick={() => (copyMode = true)}>Nur eine Kopie verschicken</button>
+    </div>
+  {/if}
 </Sheet>
 
 <Sheet bind:open={editOpen} title="Profil">
@@ -160,4 +190,7 @@
   .tlist { display: flex; flex-wrap: wrap; gap: 6px 14px; }
   .tlist a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; min-height: 28px; }
   .tight { gap: 6px; }
+  .status { font-size: 13px; color: var(--gold); text-align: center; margin: 0; }
+  .status.err { color: var(--warn); }
+  .link { align-self: center; font-size: 12px; text-decoration: underline; min-height: 32px; }
 </style>

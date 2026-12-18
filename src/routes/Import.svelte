@@ -5,7 +5,7 @@
   import { route, go } from '../lib/router.svelte.js'
   import { zutat, zutatName } from '../lib/catalog.svelte.js'
   import { unpack } from '../lib/share.js'
-  import { sync, joinSync, normalizeCode } from '../lib/sync.svelte.js'
+  import { joinSync, normalizeCode } from '../lib/sync.svelte.js'
 
   const syncCode = $derived(normalizeCode(route.query.get('s')))
   let syncErr = $state('')
@@ -13,7 +13,7 @@
     syncErr = ''
     try {
       await joinSync(syncCode)
-      go('/')
+      go('/bestand')
     } catch (e) {
       syncErr = e?.code === 'permission-denied' ? 'Zugriff verweigert' : e.message || 'Fehlgeschlagen'
     }
@@ -40,13 +40,13 @@
   <header><Emblem /></header>
   {#if syncCode}
     <div class="card box stack">
-      <span class="section-label">Geräte abgleichen</span>
-      {#if sync.code === syncCode}
-        <p class="muted">Dieses Gerät ist bereits verbunden.</p>
-        <a class="btn block" href="#/">Zur App</a>
+      <span class="section-label">Gemeinsamer Bestand</span>
+      {#if db.profiles.some((x) => x.sync === syncCode)}
+        <p class="muted">Dieser Bestand ist auf diesem Gerät schon verbunden.</p>
+        <a class="btn block" href="#/bestand">Zum Bestand</a>
       {:else}
-        <h1>Gerät verbinden</h1>
-        <p class="muted">Ab jetzt werden Bestand, Favoriten, Bewertungen, eigene Cocktails und Party-Auswahl mit deinen anderen Geräten abgeglichen. Die Daten auf diesem Gerät werden dabei ersetzt.</p>
+        <h1>Bestand verbinden</h1>
+        <p class="muted">Der Bestand wird als eigenes Profil angelegt und bleibt mit den anderen Geräten abgeglichen: Änderungen an den Zutaten erscheinen überall.</p>
         {#if syncErr}<p class="err" role="alert">{syncErr}</p>{/if}
         <button class="btn solid block" onclick={takeSync}>Verbinden</button>
         <a class="btn block" href="#/">Abbrechen</a>

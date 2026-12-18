@@ -1,10 +1,10 @@
-// Geräte-Abgleich über Firebase Firestore (kostenloser Spark-Plan).
-// Alle Geräte mit demselben Sync-Code teilen ein Dokument sync/<code>.
-// Pro Bereich (Profile, Favoriten, ...) gewinnt die jüngste Änderung.
+// Abgleich einzelner Bestand-Profile über Firebase Firestore (kostenloser Spark-Plan).
+// Ein Profil mit Sync-Code wird mit allen Geräten abgeglichen, die denselben Code nutzen.
+// Abgeglichen werden nur Name und Zutaten des Profils. Die jüngste Änderung gewinnt.
 import { tick } from 'svelte'
 import { initializeApp } from 'firebase/app'
 import { getFirestore, doc, getDoc, setDoc } from 'firebase/firestore/lite'
-import { db } from './store.svelte.js'
+import { db, newId } from './store.svelte.js'
 import { appUrl } from './router.svelte.js'
 
 const firebaseConfig = {
@@ -15,57 +15,46 @@ const firebaseConfig = {
   messagingSenderId: '805739394383',
   appId: '1:805739394383:web:4a1af90d6efbba3cef413a'
 }
-
-// Was abgeglichen wird. Darstellung (hell/dunkel) bleibt pro Gerät.
-const KEYS = ['profiles', 'favs', 'recent', 'ratings', 'own', 'party']
-const META = 'cocktail-sync-v1'
 const ALPHABET = 'abcdefghjkmnpqrstuvwxyz23456789'
-
-function loadMeta() {
-  try {
-    const m = JSON.parse(localStorage.getItem(META)) ?? {}
-    return { code: m.code ?? null, t: m.t ?? {}, last: m.last ?? 0, status: 'idle', error: '' }
-  } catch {
-    return { code: null, t: {}, last: 0, status: 'idle', error: '' }
-  }
-}
-
-export const sync = $state(loadMeta())
 
 let firestore
 const store = () => (firestore ??= getFirestore(initializeApp(firebaseConfig)))
+const ref = (code) => doc(store(), 'sync', code)
 
+// Status je Sync-Code: { state: 'busy'|'ok'|'error'|'offline', last, error }
+export const status = $state({})
+
+const snap = {}
 let applying = false
-let running = false
-let again = false
-let timer
-const snap = Object.fromEntries(KEYS.map((k) => [k, JSON.stringify(db[k])]))
+const running = new Set()
+const again = new Set()
+const timers = {}
+
+const content = (p) => JSON.stringify({ n: p.name, i: p.items })
 
 $effect.root(() => {
-  for (const k of KEYS) {
-    $effect(() => {
-      const s = JSON.stringify(db[k])
-      if (s === snap[k]) return
-      snap[k] = s
-      if (applying) return
-      sync.t[k] = Date.now()
-      schedule()
-    })
-  }
   $effect(() => {
-    localStorage.setItem(META, JSON.stringify({ code: sync.code, t: sync.t, last: sync.last }))
+    for (const p of db.profiles) {
+      if (!p.sync) continue
+      const s = content(p)
+      if (snap[p.sync] === undefined) { snap[p.sync] = s; continue }
+      if (s === snap[p.sync]) continue
+      snap[p.sync] = s
+      if (applying) continue
+      p.t = Date.now()
+      schedule(p.sync)
+    }
   })
 })
 
-function schedule(ms = 1500) {
-  if (!sync.code) return
-  clearTimeout(timer)
-  timer = setTimeout(syncNow, ms)
+function schedule(code, ms = 1200) {
+  clearTimeout(timers[code])
+  timers[code] = setTimeout(() => syncCode(code), ms)
 }
 
 export function normalizeCode(s) {
   const raw = (s ?? '').toLowerCase().replace(/[^a-z0-9]/g, '')
-  return raw.length >= 20 ? raw.match(/.{1,4}/g).join('-') : null
+  return raw.length >= 24 ? raw.slice(0, 24).match(/.{4}/g).join('-') : null
 }
 
 function newCode() {
@@ -73,83 +62,87 @@ function newCode() {
   return normalizeCode([...bytes].map((b) => ALPHABET[b % ALPHABET.length]).join(''))
 }
 
-export const syncLink = () => appUrl('/import?s=' + sync.code)
+export const syncLink = (p) => appUrl('/import?s=' + p.sync)
 
-export async function syncNow() {
-  if (!sync.code) return
-  if (running) { again = true; return }
-  if (!navigator.onLine) { sync.status = 'offline'; return }
-  running = true
-  sync.status = 'busy'
+const errText = (e) =>
+  e?.code === 'permission-denied' ? 'Zugriff verweigert (Datenbank-Regeln prüfen)' : e?.message?.startsWith('Diesen') ? e.message : 'Abgleich fehlgeschlagen'
+
+export async function syncCode(code) {
+  const p = db.profiles.find((x) => x.sync === code)
+  if (!p) return
+  if (running.has(code)) { again.add(code); return }
+  if (!navigator.onLine) { status[code] = { ...status[code], state: 'offline' }; return }
+  running.add(code)
+  status[code] = { ...status[code], state: 'busy' }
   try {
-    const ref = doc(store(), 'sync', sync.code)
-    const s = await getDoc(ref)
-    const remote = s.exists() ? { data: JSON.parse(s.data().data), t: s.data().t ?? {} } : { data: {}, t: {} }
-    let push = !s.exists()
-
-    applying = true
-    for (const k of KEYS) {
-      const rt = remote.t[k] ?? 0
-      const lt = sync.t[k] ?? 0
-      if (rt > lt && k in remote.data) {
-        db[k] = remote.data[k]
-        sync.t[k] = rt
-      } else if (lt > rt) {
-        push = true
-      }
+    const s = await getDoc(ref(code))
+    const remote = s.exists() ? s.data() : null
+    const rt = remote?.t ?? 0
+    const lt = p.t ?? 0
+    if (remote && rt > lt) {
+      applying = true
+      p.name = remote.name
+      p.items = [...remote.items]
+      p.t = rt
+      snap[code] = content(p)
+      await tick()
+      applying = false
+    } else if (!remote || lt > rt) {
+      await setDoc(ref(code), { name: p.name, items: [...p.items], t: lt || Date.now(), v: 1 })
     }
-    if (!db.profiles.length) db.profiles = [{ id: 'p1', name: 'Zuhause', items: [] }]
-    if (!db.profiles.some((p) => p.id === db.active)) db.active = db.profiles[0].id
-    await tick()
-    applying = false
-
-    if (push) {
-      const data = Object.fromEntries(KEYS.map((k) => [k, $state.snapshot(db[k])]))
-      await setDoc(ref, { data: JSON.stringify(data), t: { ...sync.t }, v: 1 })
-    }
-    sync.last = Date.now()
-    sync.status = 'ok'
-    sync.error = ''
+    status[code] = { state: 'ok', last: Date.now(), error: '' }
   } catch (e) {
     applying = false
-    sync.status = 'error'
-    sync.error = e?.code === 'permission-denied' ? 'Zugriff verweigert (Datenbank-Regeln prüfen)' : 'Abgleich fehlgeschlagen'
+    status[code] = { ...status[code], state: 'error', error: errText(e) }
     console.error(e)
   } finally {
-    running = false
-    if (again) { again = false; schedule(300) }
+    running.delete(code)
+    if (again.delete(code)) schedule(code, 300)
   }
 }
 
-// Neuen Abgleich starten: Daten dieses Geräts sind der Ausgangspunkt
-export async function setupSync() {
-  const now = Date.now()
-  for (const k of KEYS) sync.t[k] = now
-  sync.code = newCode()
-  await syncNow()
+export function syncAll() {
+  for (const p of db.profiles) if (p.sync) syncCode(p.sync)
 }
 
-// Einem bestehenden Abgleich beitreten: die abgeglichenen Daten ersetzen die dieses Geräts
-export async function joinSync(code) {
-  const c = normalizeCode(code)
-  if (!c) throw new Error('Ungültiger Code')
+// Abgleich für ein bestehendes Profil starten
+export async function startSync(p) {
+  p.t = Date.now()
+  p.sync = newCode()
+  snap[p.sync] = content(p)
+  await syncCode(p.sync)
+}
+
+// Per Code einem abgeglichenen Bestand beitreten: wird als eigenes Profil angelegt
+export async function joinSync(input) {
+  const code = normalizeCode(input)
+  if (!code) throw new Error('Ungültiger Code')
+  const existing = db.profiles.find((p) => p.sync === code)
+  if (existing) { db.active = existing.id; return existing }
   if (!navigator.onLine) throw new Error('Keine Internetverbindung')
-  const s = await getDoc(doc(store(), 'sync', c))
+  let s
+  try { s = await getDoc(ref(code)) } catch (e) { throw new Error(errText(e)) }
   if (!s.exists()) throw new Error('Diesen Code gibt es nicht')
-  sync.t = {}
-  sync.code = c
-  await syncNow()
+  const r = s.data()
+  const p = { id: newId('p'), name: r.name, items: [...r.items], sync: code, t: r.t }
+  snap[code] = content(p)
+  db.profiles.push(p)
+  db.active = p.id
+  status[code] = { state: 'ok', last: Date.now(), error: '' }
+  return p
 }
 
-export function stopSync() {
-  clearTimeout(timer)
-  sync.code = null
-  sync.status = 'idle'
-  sync.last = 0
+// Abgleich auf diesem Gerät beenden; das Profil bleibt als normale Kopie erhalten
+export function stopSync(p) {
+  clearTimeout(timers[p.sync])
+  delete status[p.sync]
+  delete snap[p.sync]
+  delete p.sync
+  delete p.t
 }
 
 // Automatisch abgleichen: beim Start, beim Zurückkehren in die App, bei Netz, jede Minute
-if (sync.code) setTimeout(syncNow, 500)
-document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && syncNow())
-window.addEventListener('online', () => syncNow())
-setInterval(() => document.visibilityState === 'visible' && syncNow(), 60000)
+setTimeout(syncAll, 500)
+document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && syncAll())
+window.addEventListener('online', syncAll)
+setInterval(() => document.visibilityState === 'visible' && syncAll(), 60000)
