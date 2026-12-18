@@ -30,7 +30,7 @@
 }
 
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--text); }
+html, body { margin: 0; background: var(--bg); color: var(--text); overflow-x: clip; max-width: 100%; }
 body {
   font-family: var(--sans);
   font-size: 14px;
@@ -87,12 +87,12 @@ h1, h2, h3 { margin: 0; font-weight: 500; }
   display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 46px;
   background: var(--card); border: 1px solid var(--line); border-radius: 14px; color: var(--muted);
 }
-.search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text); font-size: 15px; }
+.search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text); font-size: 16px; }
 .search input::placeholder { color: var(--muted); }
 
 .field {
   width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 14px;
-  background: var(--card); border: 1px solid var(--line); color: var(--text); font-size: 15px; outline: 0;
+  background: var(--card); border: 1px solid var(--line); color: var(--text); font-size: 16px; outline: 0;
 }
 .field:focus, .search:focus-within { border-color: var(--gold); }
 

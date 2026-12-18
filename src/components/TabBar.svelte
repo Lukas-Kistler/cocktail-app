@@ -20,7 +20,7 @@
 
 <style>
   nav {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; width: 100%; transform: translateZ(0);
     display: flex; justify-content: center;
     border-top: 1px solid var(--line); background: var(--bg);
     padding-bottom: max(10px, var(--safe-b));

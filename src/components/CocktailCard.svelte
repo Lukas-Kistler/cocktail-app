@@ -48,7 +48,7 @@
   .body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 7px; padding: 6px 2px 4px 0; pointer-events: none; }
   .top { display: flex; justify-content: space-between; gap: 6px; align-items: flex-start; }
   .name { font-size: 15px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; line-height: 1.25; }
-  .fav { pointer-events: auto; position: relative; z-index: 1; color: var(--gold); width: 40px; height: 40px; margin: -10px -8px 0 0; display: flex; align-items: center; justify-content: center; }
+  .fav { pointer-events: auto; position: relative; z-index: 1; color: var(--gold); width: 40px; height: 40px; margin: -10px -4px 0 0; display: flex; align-items: center; justify-content: center; }
   .meta { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
   .dots { display: inline-flex; gap: 3px; }
   .dots span { width: 6px; height: 6px; border-radius: 3px; background: var(--line); }

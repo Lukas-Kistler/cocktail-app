@@ -146,8 +146,8 @@
   .seg button { flex: 1; min-height: 40px; border-radius: 10px; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   .seg button.on { background: var(--card); color: var(--gold); }
   section { margin-top: 22px; display: flex; flex-direction: column; gap: 10px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
-  .item { display: flex; align-items: center; gap: 10px; text-align: left; min-height: 46px; padding: 8px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); line-height: 1.25; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 40vw), 1fr)); gap: 8px; }
+  .item { display: flex; align-items: center; gap: 10px; text-align: left; min-height: 46px; padding: 8px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); line-height: 1.25; min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
   .item.on { border-color: var(--gold); }
   .box { width: 22px; height: 22px; border-radius: 7px; border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--on-gold); }
   .item.on .box { background: var(--gold); border-color: var(--gold); }
