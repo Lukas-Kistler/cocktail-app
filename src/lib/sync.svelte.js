@@ -2,31 +2,15 @@
 // Ein Profil mit Sync-Code wird mit allen Geräten abgeglichen, die denselben Code nutzen.
 // Abgeglichen werden nur Name und Zutaten des Profils. Die jüngste Änderung gewinnt.
 import { tick } from 'svelte'
-import { initializeApp } from 'firebase/app'
-import { getFirestore, doc, getDoc, setDoc, collection, getDocs } from 'firebase/firestore/lite'
-import { db, newId, activeProfile } from './store.svelte.js'
+import { doc, getDoc, setDoc } from 'firebase/firestore/lite'
+import { fs } from './firebase.js'
+import { db, newId } from './store.svelte.js'
 import { appUrl } from './router.svelte.js'
 
-const firebaseConfig = {
-  apiKey: 'AIzaSyDfBihakKY3g84YeU8YSfXWr6Td5aPHXXU',
-  authDomain: 'cocktail-app-a9193.firebaseapp.com',
-  projectId: 'cocktail-app-a9193',
-  storageBucket: 'cocktail-app-a9193.firebasestorage.app',
-  messagingSenderId: '805739394383',
-  appId: '1:805739394383:web:4a1af90d6efbba3cef413a'
-}
 const ALPHABET = 'abcdefghjkmnpqrstuvwxyz23456789'
 
-let firestore
-const store = () => (firestore ??= getFirestore(initializeApp(firebaseConfig)))
+const store = fs
 const ref = (code) => doc(store(), 'sync', code)
-
-// Jedes Gerät hat eine feste, zufällige Kennung für seine Bewertungen
-const DEVICE = localStorage.getItem('cocktail-device') ?? newId('d')
-localStorage.setItem('cocktail-device', DEVICE)
-
-// Bewertungen aller Geräte eines gemeinsamen Bestands: code -> { cocktailId: { sum, n } }
-export const groupRatings = $state({})
 
 // Status je Sync-Code: { state: 'busy'|'ok'|'error'|'offline', last, error }
 export const status = $state({})
@@ -53,53 +37,6 @@ $effect.root(() => {
     }
   })
 })
-
-// Eigene Bewertungen an alle gemeinsamen Bestände senden (eine Datei pro Gerät)
-let ratingSnap = JSON.stringify(db.ratings)
-let ratingTimer
-$effect.root(() => {
-  $effect(() => {
-    const s = JSON.stringify(db.ratings)
-    if (s === ratingSnap) return
-    ratingSnap = s
-    clearTimeout(ratingTimer)
-    ratingTimer = setTimeout(pushRatings, 1200)
-  })
-})
-
-const ownRatings = () => Object.fromEntries(Object.entries($state.snapshot(db.ratings)).filter(([, v]) => v > 0))
-
-async function pushRatings() {
-  if (!navigator.onLine) return
-  for (const p of db.profiles) {
-    if (!p.sync) continue
-    try {
-      await setDoc(doc(store(), 'sync', p.sync, 'ratings', DEVICE), { r: ownRatings(), t: Date.now() })
-      await loadRatings(p.sync)
-    } catch (e) { console.error(e) }
-  }
-}
-
-async function loadRatings(code) {
-  const snap = await getDocs(collection(store(), 'sync', code, 'ratings'))
-  const agg = {}
-  snap.forEach((d) => {
-    for (const [id, v] of Object.entries(d.data().r ?? {})) {
-      if (!(v > 0)) continue
-      agg[id] ??= { sum: 0, n: 0 }
-      agg[id].sum += v
-      agg[id].n++
-    }
-  })
-  groupRatings[code] = agg
-}
-
-// Durchschnitt für den aktiven Bestand (nur wenn er gemeinsam genutzt wird)
-export function groupRating(id) {
-  const code = activeProfile()?.sync
-  const g = code && groupRatings[code]?.[id]
-  return g ? { avg: g.sum / g.n, n: g.n } : null
-}
 
 function schedule(code, ms = 1200) {
   clearTimeout(timers[code])
@@ -144,7 +81,6 @@ export async function syncCode(code) {
     } else if (!remote || lt > rt) {
       await setDoc(ref(code), { name: p.name, items: [...p.items], t: lt || Date.now(), v: 1 })
     }
-    await loadRatings(code)
     status[code] = { state: 'ok', last: Date.now(), error: '' }
   } catch (e) {
     applying = false
@@ -166,7 +102,6 @@ export async function startSync(p) {
   p.sync = newCode()
   snap[p.sync] = content(p)
   await syncCode(p.sync)
-  pushRatings()
 }
 
 // Per Code einem abgeglichenen Bestand beitreten: wird als eigenes Profil angelegt
@@ -185,7 +120,6 @@ export async function joinSync(input) {
   db.profiles.push(p)
   db.active = p.id
   status[code] = { state: 'ok', last: Date.now(), error: '' }
-  pushRatings()
   return p
 }
 

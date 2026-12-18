@@ -6,7 +6,11 @@ const defaults = () => ({
   active: 'p1',
   favs: [],
   recent: [], // [{ id, t }]
-  ratings: {}, // id -> 1..5
+  ratings: {}, // id -> 1..5 (eigene Bewertung, wird mit allen geteilt)
+  comments: {}, // id -> Kommentar (für alle sichtbar)
+  notes: {}, // id -> private Notiz (nur auf diesem Gerät)
+  reviewName: '', // Vorname für Kommentare
+  pendingReviews: [], // noch nicht gesendete Bewertungen
   filters: { alkfrei: false, maxSchw: 3, ohne: [], nurMixbar: false },
   party: { title: '', ids: [] },
   own: [], // eigene Kreationen, gleiches Format wie die festen Rezepte
